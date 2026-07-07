@@ -30,8 +30,10 @@ chaînage RJ45, **buck 100 V LM5164** (48 V → 5 V) intégré au schéma racine
 et routé dans le coin alim (remplace le MCP16331, Vin max 50 V).
 ERC/DRC = baseline (351 vs 352 / 22 violations héritées), 0 non connecté.
 
-⚠ Fichiers de fabrication **pas encore exportés** — à faire après revue
-KiCad du coin buck.
+**Fichiers de fabrication prêts** (rev A, post-revue routage) :
+[`jlcpcb/gerber/`](BMU-v2-48v/jlcpcb/gerber/) +
+[`jlcpcb/assembly/`](BMU-v2-48v/jlcpcb/assembly/) — 12 réfs BOM sans LCSC
+à matcher au devis.
 
 | Cellule buck LM5164 | Coin buck routé (3D) |
 |---|---|

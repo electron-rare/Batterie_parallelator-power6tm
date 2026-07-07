@@ -5,7 +5,9 @@ TVA/douane (~20 % à l'import)**, barème JLCPCB économique 2 couches HASL +
 assemblage SMT économique. Le devis en ligne JLCPCB fait foi — les fichiers
 de fab de la sous-carte sont déjà prêts
 (`KXKM_Batterie_Parallelator/hardware/pcb-bmu-v2/BMU_switch_mosfet_48v/jlcpcb/`),
-ceux de la carte mère restent à exporter après revue KiCad.
+ceux de la carte mère sont exportés aussi
+(`hardware/BMU-v2-48v/jlcpcb/` : gerbers UTC + BOM 32 lignes dont 20 avec
+LCSC + CPL 86 placements Top ; 12 réfs à compléter au devis).
 
 ## 1. Sous-carte MOSFET 48 V (`BMU_switch_mosfet_48v`)
 
@@ -77,8 +79,9 @@ IDC + borniers, ~45 min/carte) ou +4 $/carte en assemblage TH JLC.
   sinon INA238 (pin-compatible, plus précis) ou consigne LCSC.
 - **VPT85BB-01A** (transfo d'isolation) : niche Triad — quasi sûr hors
   catalogue JLC : prévoir pose main (4 pads) ou consigne.
-- Les gerbers/BOM/CPL de la carte mère 48 V ne sont pas encore exportés
-  (fait pour la sous-carte) — à générer après ta revue KiCad du coin buck.
+- Gerbers/BOM/CPL de la carte mère exportés (rev A post-revue routage) —
+  12 réfs sans LCSC à matcher au devis (LM5164, TCA9535, L1, R précision,
+  gros condensateurs), cf. `hardware/BMU-v2-48v/jlcpcb/assembly/`.
 
 ## 3. Besoin en cartes par option système
 

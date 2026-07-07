@@ -6416,7 +6416,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b5c24918-4c32-4322-8135-1c3ae7f32bb3")
 		(property "Reference" "D5"
 			(at 240.03 33.02 90)
@@ -7042,7 +7042,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "f82d5906-c995-42d7-b45d-cf0a97b74313")
 		(property "Reference" "D9"
 			(at 240.03 43.18 90)
