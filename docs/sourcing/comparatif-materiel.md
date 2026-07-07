@@ -20,12 +20,14 @@ d'un équivalent AliExpress de tournée.
 
 | Produit | Source | Prix indicatif | Avis |
 |---|---|---|---|
-| **Victron MultiPlus 48/1200/13-16** | innpo.fr / batterie-solaire.com | ≈ 520–620 € | ✅ **Recommandé** : remplace onduleur + chargeur + KM1, VE.Bus, charge 13 A réglée 54,6 V |
-| Victron MultiPlus 48/800/9-16 | batterie-solaire.com | ≈ 400–480 € | Compact, 9 A de charge, suffit à la charge son 700 W |
-| Victron MultiPlus-II 48/3000/35-32 | APB Energy / alt-energie | ≈ 900–1200 € | Si montée en puissance (3 kVA, 35 A) |
+| **2× Victron MultiPlus-II 48/3000/35-32 (parallèle VE.Bus)** | APB Energy / batterie-solaire.com | ≈ 1800–2200 € (les 2) | ✅ **Recommandé** : 4,8 kW cont / ≈ 11 kW crête, chargeur cumulé 70 A, redondance de tournée |
+| Victron MultiPlus-II 48/5000/70-50 | APB Energy / innpo.fr | ≈ 1250–1550 € | Mono-boîtier : 4 kW cont / 9 kW crête, chargeur 70 A — si pics ≤ 9 kW |
+| Victron Quattro 48/8000/110 | APB Energy | ≈ 2500–3100 € | 6,5 kW cont / 16,5 kW crête, 2 entrées AC (groupe + secteur) |
+| Studer Xtender XTH 8000-48 | EnerMoov / SINES | ≈ 4000–5000 € | 7 kVA cont / 21 kVA 5 s — le roi de la surcharge, budget × 2 |
+| Victron MultiPlus 48/1200/13-16 | innpo.fr / batterie-solaire.com | ≈ 520–620 € | Petite config d'appoint (≤ 2,4 kW crête) |
 | Studer Xtender XTS 1400-48 | ERM Energies / SINES | ≈ 1400–1700 € | Premium suisse, Smart-Boost — hors budget sauf exigence fiabilité extrême |
 | Studer Xtender XTM 1500-48 | EnerMoov / APB | ≈ 1800–2100 € | Idem, gamme supérieure |
-| Hybride « tout-en-un » 3 kW 48 V (onduleur+chargeur+MPPT) | AliExpress (PowMr et clones) | ≈ 250–420 € | Intègre même le MPPT ; ⚠ vérifier réglage absorption 54,6 V au 0,1 V, ventilation bruyante, THD/qualité variable — option budget tournée uniquement |
+| Hybride « tout-en-un » 6 kW 48 V (onduleur+chargeur+MPPT) | AliExpress (PowMr et clones) | ≈ 450–700 € | ~5 kW cont / ~10 kW crête annoncés (optimiste) ; ⚠ vérifier réglage absorption 54,6 V au 0,1 V, ventilation bruyante, THD/qualité variable — option budget tournée uniquement, prévoir 2× la marge |
 
 ## 2. Chargeur secteur 230 V → 54,6 V (13s)
 
@@ -46,9 +48,10 @@ sans surveillance les premières sessions.
 
 | Produit | Source | Prix indicatif | Avis |
 |---|---|---|---|
-| **Victron SmartSolar 150/35** | revendeurs Victron FR / DE | ≈ 240–290 € | ✅ Référence retenue — 3 panneaux série, 35 A, profil Li custom 54,6 V via BT, VE.Direct |
-| Victron SmartSolar 100/20-48 | idem | ≈ 110–140 € | Moins cher mais marge Voc quasi nulle à 48 V (100 V max PV) — seulement si panneaux 60 cellules |
-| Victron SmartSolar 150/45 | idem | ≈ 320–380 € | Si extension du champ PV plus tard |
+| **Victron SmartSolar 150/70** | revendeurs Victron FR / DE | ≈ 430–520 € | ✅ Référence retenue (config 15 kWh) — 2 strings 3×425 W, 70 A, profil Li custom 54,6 V via BT, VE.Direct |
+| Victron SmartSolar 150/35 | idem | ≈ 240–290 € | Config de départ 4 kWh (1 string, 35 A) — cumulable avec un 2ᵉ contrôleur ensuite |
+| Victron SmartSolar 250/100 | idem | ≈ 620–750 € | Champ > 4 kWc — au-delà du besoin |
+| Victron SmartSolar 100/20-48 | idem | ≈ 110–140 € | Marge Voc quasi nulle à 48 V (100 V max PV) — seulement si panneaux 60 cellules |
 | MPPT générique 48 V « Li » 30–40 A | AliExpress | ≈ 60–100 € | ⚠ La plupart ne règlent pas l'absorption à 54,6 V précisément (préréglages LiFePO4 58,4 V) et les « MPPT » à <50 € sont souvent des PWM déguisés — à éviter sur du NMC 13s |
 
 ## 4. Panneaux PV (string 3 × série pour 150/35)
@@ -62,8 +65,11 @@ sans surveillance les premières sessions.
 
 | Produit | Source | Prix indicatif | Rôle |
 |---|---|---|---|
-| Fusibles MEGA/Midi 32 A + porte-fusible | AliExpress / 12voltplanet | ≈ 8–15 € | Départ bus → onduleur |
-| Sectionneur DC bipolaire 63 A (rotatif) | AliExpress / Legrand | ≈ 10–35 € | Isolement onduleur + précharge |
+| Fusible classe T / NH00 300–350 A + porte-fusible | TME / victron-shop | ≈ 40–80 € | Départ bus → onduleurs (pics 275 A) |
+| Barre bus cuivre 250 A (2× + et −) | AliExpress / TME | ≈ 20–40 € | Nœud bus 48 V |
+| Sectionneur DC 400 A (coupe-batterie) | AliExpress / Blue Sea | ≈ 25–80 € | Isolement onduleurs + précharge |
+| Câble 70 mm² souple + cosses M8/M10 | grossiste élec FR | ≈ 12–18 €/m | Tronçon bus → onduleurs |
+| Fusibles MEGA/Midi 32–40 A + porte-fusible | AliExpress / 12voltplanet | ≈ 8–15 € | Arrivée de chaque pack sur le bus |
 | Résistance précharge 100 Ω / 25 W (alu châssis) | AliExpress / TME | ≈ 3–8 € | Précharge condensateurs onduleur |
 | Anderson SB50 gris (paire) | AliExpress / batterie-shop | ≈ 5–10 € | Connecteur bus 48 V par pack/carte |
 | XT60/XT90 | AliExpress | ≈ 2–6 € | Sorties chargeurs génériques |
@@ -73,30 +79,33 @@ sans surveillance les premières sessions.
 
 ## 6. Budgets indicatifs
 
-**Config A — combinée (recommandée)** :
+**Config A — sound system 10 kW crête / banc 15 kWh (recommandée)** :
 
 | Poste | Choix | Prix |
 |---|---|---|
-| Onduleur + chargeur + transfert | MultiPlus 48/1200/13-16 | ≈ 570 € |
-| Chargeur PV | SmartSolar 150/35 | ≈ 260 € |
-| Panneaux | 3 × 425 W rigides | ≈ 330 € |
-| Protection + connectique DC | (§5) | ≈ 80 € |
-| **Total** | | **≈ 1240 €** |
+| Onduleurs + chargeur + transfert | 2× MultiPlus-II 48/3000/35-32 | ≈ 2000 € |
+| Chargeur PV | SmartSolar 150/70 | ≈ 470 € |
+| Panneaux | 6 × 425 W rigides (2 strings) | ≈ 660 € |
+| Protection + connectique DC (classe T, 70 mm², barres) | (§5) | ≈ 250 € |
+| **Total** | | **≈ 3380 €** |
 
-**Config B — à la carte (continuité parc Cotek)** :
+**Config B — départ 4 kWh / pics ≤ 5 kW (évolutive vers A)** :
 
 | Poste | Choix | Prix |
 |---|---|---|
-| Onduleur | Cotek SK-700-248 | ≈ 420 € |
-| Chargeur secteur | NPB-750-48 | ≈ 200 € |
+| Onduleur + chargeur + transfert | 1× MultiPlus-II 48/3000/35-32 | ≈ 1000 € |
 | Chargeur PV | SmartSolar 150/35 | ≈ 260 € |
 | Panneaux | 3 × 425 W rigides | ≈ 330 € |
-| Protection + connectique DC | (§5) | ≈ 80 € |
-| **Total** | | **≈ 1290 €** |
+| Protection + connectique DC | (§5) | ≈ 150 € |
+| **Total** | | **≈ 1740 €** |
 
-**Config C — budget tournée** (hybride tout-en-un AliExpress + panneaux,
-MPPT et chargeur intégrés) : **≈ 650–800 €** — à réserver aux usages
-surveillés, après validation banc du réglage 54,6 V.
+Le 2ᵉ MultiPlus-II, le passage 150/35 → 150/70 (ou 2ᵉ contrôleur) et le
+2ᵉ string s'ajoutent ensuite sans rien jeter.
+
+**Config C — budget tournée** (hybride 6 kW tout-en-un AliExpress + panneaux,
+MPPT et chargeur intégrés) : **≈ 1100–1400 €** — à réserver aux usages
+surveillés, après validation banc du réglage 54,6 V ; ne tient pas les vrais
+pics 10 kW.
 
 ## Sources
 

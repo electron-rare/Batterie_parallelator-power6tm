@@ -14,15 +14,25 @@ schémas de branchement des cartes BMU 48 V.
 | [`docs/branchement/branchement-48v-systeme.svg`](docs/branchement/branchement-48v-systeme.svg) | Schéma de branchement DC : packs 13s → BMU → bus 48 V → onduleur/chargeurs |
 | [`docs/branchement/branchement-ac-boitier.svg`](docs/branchement/branchement-ac-boitier.svg) | Schéma AC : boîtier 230 V existant (KM1 inverseur de source) |
 
+## Cahier des charges
+
+Bancs de **4 à 15 kWh** en packs 13s Li-ion génériques à BMS intégré
+(39,0–54,6 V), **pics 10 kW sur le 230 V** en usage sound system
+(≈ 275 A crête sur le bus DC à 39 V).
+
 ## Architecture retenue (proposition)
 
-- **Onduleur + chargeur + transfert : Victron MultiPlus 48/1200/13-16**
-  (option combinée — remplace la paire Cotek SK-700-248 + Mean Well
-  NPB-750-48 et la fonction KM1 du boîtier AC).
-- **Recharge PV : Victron SmartSolar MPPT 150/35** + string 3 × 425 W,
-  profil Li custom **absorption 54,6 V / float 54,0 V**.
-- Packs **13s Li-ion génériques à BMS intégré** (39,0–54,6 V), commutés et
-  mesurés par la BMU-v2-48v (INA237 + 8× IRF5210 back-to-back par voie).
+- **Onduleurs + chargeur + transfert : 2× Victron MultiPlus-II
+  48/3000/35-32 en parallèle VE.Bus** — 4,8 kW continus, ≈ 11 kW crête,
+  chargeur cumulé 70 A, redondance de tournée (remplace aussi la fonction
+  KM1 du boîtier AC).
+- **Recharge PV : Victron SmartSolar MPPT 150/70** + 2 strings 3 × 425 W
+  (2,55 kWc), profil Li custom **absorption 54,6 V / float 54,0 V**.
+- Packs commutés et mesurés par la BMU-v2-48v (INA237 + 8× IRF5210
+  back-to-back par voie, ~15–20 A continus/voie) — **pics 10 kW : au moins
+  8 voies fermées**.
+- Config de départ 4 kWh évolutive (1× MP-II + 150/35) sans rien jeter —
+  voir budgets dans le sourcing.
 
 ![Branchement système 48 V](docs/branchement/branchement-48v-systeme.svg)
 

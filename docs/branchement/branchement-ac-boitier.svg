@@ -75,14 +75,14 @@
 
   <!-- exterieur : chargeur + multiplus -->
   <rect x="900" y="150" width="360 " height="180" class="box"/>
-  <text x="920" y="180" class="t">MultiPlus 48/1200/13-16</text>
+  <text x="920" y="180" class="t">2× MultiPlus-II 48/3000/35-32</text>
   <text x="920" y="202" class="s">AC-in ← départ chargeur (via PowerCON)</text>
   <text x="920" y="220" class="s">AC-out → PC « Convertisseur »</text>
   <text x="920" y="238" class="s">DC ↔ bus 48 V (voir branchement-48v-systeme)</text>
-  <text x="920" y="262" class="n">transfert interne 16 A : KM1 devient un simple</text>
+  <text x="920" y="262" class="n">transfert interne : KM1 devient un simple</text>
   <text x="920" y="278" class="n">bypass manuel (inter. 2 positions conservé)</text>
-  <text x="920" y="302" class="n">Option B : chargeur NPB-750-48 sur ce départ +</text>
-  <text x="920" y="318" class="n">onduleur Cotek SK-700-248 sur la PC convertisseur</text>
+  <text x="920" y="302" class="n">⚠ limiter l'AC-in à 16 A (VictronConnect) :</text>
+  <text x="920" y="318" class="n">charge 70 A + traversant &gt; C16 sinon (ou passer C20)</text>
 
   <path class="ac" d="M170,630 V700 H940 V330" marker-end="url(#arr2)"/>
   <text x="600" y="692" class="lac">230 V chargeur</text>
