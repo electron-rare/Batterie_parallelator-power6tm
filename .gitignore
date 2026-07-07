@@ -2,3 +2,10 @@
 *.bak
 _autosave-*
 *.tmp
+
+# KiCad local state
+*.kicad_prl
+*.lck
+~*
+**/*-backups/
+fp-info-cache
