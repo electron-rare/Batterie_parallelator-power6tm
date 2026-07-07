@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 760" font-family="Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+  </defs>
+  <style>
+    .box{fill:#fff;stroke:#222;stroke-width:2}
+    .t{fill:#111;font-size:16px;font-weight:bold}
+    .s{fill:#333;font-size:12.5px}
+    .n{fill:#666;font-size:11px;font-style:italic}
+    .ac{stroke:#1565c0;stroke-width:3;fill:none}
+    .acalt{stroke:#e65100;stroke-width:3;fill:none}
+    .sig{stroke:#8e24aa;stroke-width:1.8;fill:none;stroke-dasharray:6 4}
+    .lac{fill:#1565c0;font-size:12px;font-weight:bold}
+    .lalt{fill:#e65100;font-size:12px;font-weight:bold}
+  </style>
+
+  <text x="30" y="42" font-size="24" font-weight="bold" fill="#111">power6tm — boîtier électrique 230 V (inversion de source KM1)</text>
+  <text x="30" y="64" class="n">reprise du boîtier existant « boitier elec.qet » — inchangé, seuls les équipements branchés sur les départs changent</text>
+
+  <!-- cadre boitier -->
+  <rect x="30" y="90" width="800" height="560" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="45" y="115" class="n" font-size="13">Coffret PCE IP67 — appareillage modulaire</text>
+
+  <!-- entree -->
+  <rect x="60" y="150" width="180" height="80" class="box"/>
+  <text x="75" y="178" class="t" font-size="14">Entrée secteur</text>
+  <text x="75" y="198" class="s">PowerCon TRUE ONE</text>
+  <text x="75" y="216" class="s">230 V · 16 A</text>
+
+  <!-- diff -->
+  <rect x="300" y="150" width="170" height="80" class="box"/>
+  <text x="315" y="178" class="t" font-size="14">Inter. diff.</text>
+  <text x="315" y="198" class="s">40 A / 30 mA</text>
+  <text x="315" y="216" class="s">type AC · 2P</text>
+  <path class="ac" d="M240,190 H300" marker-end="url(#arr2)"/>
+
+  <!-- C16 -->
+  <rect x="530" y="150" width="150" height="80" class="box"/>
+  <text x="545" y="178" class="t" font-size="14">Disjoncteur</text>
+  <text x="545" y="198" class="s">C16 · 1P+N</text>
+  <path class="ac" d="M470,190 H530" marker-end="url(#arr2)"/>
+
+  <!-- KM1 -->
+  <rect x="300" y="330" width="380" height="180" class="box"/>
+  <text x="320" y="360" class="t">KM1 — contacteur inverseur de source</text>
+  <text x="320" y="384" class="s">Bobine 230 V alimentée par le secteur (aval C16)</text>
+  <text x="320" y="404" class="s">• Secteur présent : contacts NO fermés →</text>
+  <text x="335" y="422" class="s">sortie AC sur secteur + départ chargeur alimenté</text>
+  <text x="320" y="442" class="s">• Secteur absent : contacts NF fermés →</text>
+  <text x="335" y="460" class="s">sortie AC basculée sur l'onduleur</text>
+  <text x="320" y="484" class="n">LC1K09008P7 (2 NO + 2 NF) + inter. 2 positions (forçage)</text>
+  <path class="ac" d="M605,230 V330" marker-end="url(#arr2)"/>
+  <text x="615" y="290" class="lac">secteur protégé</text>
+
+  <!-- depart chargeur -->
+  <rect x="60" y="560" width="220" height="70" class="box"/>
+  <text x="75" y="586" class="t" font-size="14">Départ « PowerCON Chargeur »</text>
+  <text x="75" y="606" class="s">alimenté seulement si secteur présent</text>
+  <path class="ac" d="M360,510 V595 H280" marker-end="url(#arr2)"/>
+
+  <!-- PC convertisseur (entree onduleur AC) -->
+  <rect x="380" y="560" width="220" height="70" class="box"/>
+  <text x="395" y="586" class="t" font-size="14">PC « Convertisseur »</text>
+  <text x="395" y="606" class="s">reçoit l'AC-out de l'onduleur</text>
+  <path class="acalt" d="M490,630 V680" marker-start="url(#arr2)"/>
+
+  <!-- sortie -->
+  <rect x="640" y="560" width="170" height="70" class="box"/>
+  <text x="655" y="586" class="t" font-size="14">Sortie 230 V AC</text>
+  <text x="655" y="606" class="s">vers sono / régie</text>
+  <path class="ac" d="M560,510 V595 H640" marker-end="url(#arr2)"/>
+  <path class="acalt" d="M600,630 H620 V595 H640" marker-end="url(#arr2)"/>
+
+  <!-- exterieur : chargeur + multiplus -->
+  <rect x="900" y="150" width="360 " height="180" class="box"/>
+  <text x="920" y="180" class="t">MultiPlus 48/1200/13-16</text>
+  <text x="920" y="202" class="s">AC-in ← départ chargeur (via PowerCON)</text>
+  <text x="920" y="220" class="s">AC-out → PC « Convertisseur »</text>
+  <text x="920" y="238" class="s">DC ↔ bus 48 V (voir branchement-48v-systeme)</text>
+  <text x="920" y="262" class="n">transfert interne 16 A : KM1 devient un simple</text>
+  <text x="920" y="278" class="n">bypass manuel (inter. 2 positions conservé)</text>
+  <text x="920" y="302" class="n">Option B : chargeur NPB-750-48 sur ce départ +</text>
+  <text x="920" y="318" class="n">onduleur Cotek SK-700-248 sur la PC convertisseur</text>
+
+  <path class="ac" d="M170,630 V700 H940 V330" marker-end="url(#arr2)"/>
+  <text x="600" y="692" class="lac">230 V chargeur</text>
+  <path class="acalt" d="M490,680 H1060 V330" marker-end="url(#arr2)"/>
+  <text x="700" y="672" class="lalt">AC-out onduleur</text>
+
+  <!-- legende -->
+  <rect x="900" y="420" width="360" height="150" fill="#fafafa" stroke="#ccc"/>
+  <text x="920" y="448" class="t" font-size="14">Légende</text>
+  <line x1="920" y1="472" x2="970" y2="472" class="ac"/><text x="978" y="477" class="s">230 V secteur</text>
+  <line x1="920" y1="500" x2="970" y2="500" class="acalt"/><text x="978" y="505" class="s">230 V onduleur (site isolé)</text>
+  <text x="920" y="534" class="s">Terre : PE distribué à tous les départs</text>
+  <text x="920" y="552" class="s">et au châssis onduleur (non figuré).</text>
+</svg>

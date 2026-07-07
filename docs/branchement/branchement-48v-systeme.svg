@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 940" font-family="Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+  </defs>
+  <style>
+    .box{fill:#fff;stroke:#222;stroke-width:2;rx:6}
+    .sub{fill:#f6f6f6;stroke:#666;stroke-width:1.4}
+    .t{fill:#111;font-size:16px;font-weight:bold}
+    .s{fill:#333;font-size:12.5px}
+    .n{fill:#666;font-size:11px;font-style:italic}
+    .dcp{stroke:#c62828;stroke-width:3.5;fill:none}
+    .dcm{stroke:#222;stroke-width:3.5;fill:none}
+    .ac{stroke:#1565c0;stroke-width:3;fill:none}
+    .pv{stroke:#2e7d32;stroke-width:3;fill:none}
+    .sig{stroke:#8e24aa;stroke-width:1.8;fill:none;stroke-dasharray:6 4}
+    .lbl{fill:#c62828;font-size:12px;font-weight:bold}
+    .lac{fill:#1565c0;font-size:12px;font-weight:bold}
+    .lpv{fill:#2e7d32;font-size:12px;font-weight:bold}
+  </style>
+
+  <text x="30" y="42" font-size="24" font-weight="bold" fill="#111">power6tm — branchement système 48 V (13s)</text>
+  <text x="30" y="64" class="n">Bus 39,0–54,6 V · onduleur/chargeur combiné MultiPlus (option A) · charge secteur OU photovoltaïque</text>
+
+  <!-- ============ PACKS + BMU ============ -->
+  <g>
+    <rect x="30" y="100" width="150" height="90" class="box"/>
+    <text x="45" y="128" class="t">Pack 1</text>
+    <text x="45" y="148" class="s">Li-ion 13s · BMS</text>
+    <text x="45" y="166" class="s">39,0–54,6 V</text>
+
+    <rect x="30" y="220" width="150" height="90" class="box"/>
+    <text x="45" y="248" class="t">Pack 2</text>
+    <text x="45" y="268" class="s">Li-ion 13s · BMS</text>
+    <text x="45" y="286" class="s">39,0–54,6 V</text>
+
+    <rect x="30" y="340" width="150" height="90" class="box"/>
+    <text x="45" y="368" class="t">Pack 3</text>
+    <text x="45" y="388" class="s">Li-ion 13s · BMS</text>
+    <text x="45" y="406" class="s">39,0–54,6 V</text>
+
+    <rect x="30" y="460" width="150" height="90" class="box"/>
+    <text x="45" y="488" class="t">Pack 4</text>
+    <text x="45" y="508" class="s">Li-ion 13s · BMS</text>
+    <text x="45" y="526" class="s">39,0–54,6 V</text>
+  </g>
+
+  <!-- carte mère -->
+  <rect x="280" y="90" width="330" height="500" class="box"/>
+  <text x="300" y="120" class="t">Carte mère BMU-v2-48v</text>
+  <text x="300" y="138" class="n">4 voies · mesure + commutation par pack</text>
+
+  <g>
+    <rect x="300" y="155" width="290" height="88" class="sub"/>
+    <text x="312" y="177" class="s" font-weight="bold">Voie 1</text>
+    <text x="312" y="196" class="s">INA237 (V, I, alertes) — CM 85 V</text>
+    <text x="312" y="214" class="s">Sous-carte MOSFET 48 V :</text>
+    <text x="312" y="230" class="s">8× IRF5210 back-to-back + clamp VGS 12 V</text>
+
+    <rect x="300" y="255" width="290" height="88" class="sub"/>
+    <text x="312" y="277" class="s" font-weight="bold">Voie 2</text>
+    <text x="312" y="296" class="s">INA237 + sous-carte MOSFET 48 V</text>
+    <text x="312" y="316" class="n">précharge 100 Ω sur la 1ʳᵉ voie fermée</text>
+
+    <rect x="300" y="355" width="290" height="88" class="sub"/>
+    <text x="312" y="377" class="s" font-weight="bold">Voie 3</text>
+    <text x="312" y="396" class="s">INA237 + sous-carte MOSFET 48 V</text>
+
+    <rect x="300" y="455" width="290" height="88" class="sub"/>
+    <text x="312" y="477" class="s" font-weight="bold">Voie 4</text>
+    <text x="312" y="496" class="s">INA237 + sous-carte MOSFET 48 V</text>
+    <text x="312" y="516" class="n">buck LM5164 : 48 V → 5 V logique</text>
+  </g>
+
+  <!-- packs -> voies -->
+  <path class="dcp" d="M180,130 H300 V175 H300" marker-end="url(#arr)"/>
+  <path class="dcp" d="M180,250 H300" marker-end="url(#arr)"/>
+  <path class="dcp" d="M180,370 H300 V385" marker-end="url(#arr)"/>
+  <path class="dcp" d="M180,490 H300" marker-end="url(#arr)"/>
+  <text x="200" y="122" class="lbl">+PACK</text>
+  <text x="200" y="242" class="lbl">+PACK</text>
+
+  <!-- tete de bus -->
+  <rect x="280" y="620" width="330" height="120" class="box"/>
+  <text x="300" y="648" class="t">Tête de bus</text>
+  <text x="300" y="670" class="s">ESP32 (BLE/MQTT) + I2C_repeater</text>
+  <text x="300" y="690" class="s">RJ45 isolé : ISO1540 + VPS8505 par carte</text>
+  <text x="300" y="712" class="n">chaînage vers cartes mères 2..4 (jusqu'à 16 packs)</text>
+  <path class="sig" d="M445,590 V620"/>
+  <path class="sig" d="M610,680 H700"/>
+  <text x="620" y="672" class="n">RJ45 →</text>
+
+  <!-- ============ BUS 48V ============ -->
+  <rect x="700" y="120" width="26" height="440" fill="#c62828"/>
+  <text x="713" y="105" text-anchor="middle" class="lbl" font-size="15">BUS +48 V</text>
+  <rect x="760" y="120" width="26" height="440" fill="#222"/>
+  <text x="773" y="105" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">BUS 0 V</text>
+  <path class="dcp" d="M610,200 H700"/>
+  <path class="dcm" d="M610,230 H760"/>
+  <text x="622" y="192" class="lbl">CMD sorties voies</text>
+
+  <!-- ============ ONDULEUR/CHARGEUR ============ -->
+  <g>
+    <!-- protection -->
+    <rect x="840" y="150" width="130" height="100" class="box"/>
+    <text x="855" y="178" class="t" font-size="14">Protection</text>
+    <text x="855" y="198" class="s">Fusible MEGA 32 A</text>
+    <text x="855" y="216" class="s">Sectionneur 2P</text>
+    <text x="855" y="234" class="s">+ précharge 100 Ω</text>
+    <path class="dcp" d="M726,180 H840"/>
+    <path class="dcm" d="M786,220 H840"/>
+    <text x="740" y="172" class="lbl">6 mm² · 20 A max</text>
+
+    <rect x="1030" y="130" width="290" height="150" class="box"/>
+    <text x="1050" y="160" class="t">MultiPlus 48/1200/13-16</text>
+    <text x="1050" y="180" class="s">Onduleur 1200 VA pur sinus</text>
+    <text x="1050" y="198" class="s">+ chargeur 13 A (54,6 V / float 54,0 V)</text>
+    <text x="1050" y="216" class="s">+ transfert AC 16 A intégré (UPS ~20 ms)</text>
+    <text x="1050" y="236" class="n">coupure basse programmée 40,3 V (3,1 V/él.)</text>
+    <text x="1050" y="254" class="n">option B « à la carte » : Cotek SK-700-248 + NPB-750-48</text>
+    <path class="dcp" d="M970,180 H1030"/>
+    <path class="dcm" d="M970,220 H1030"/>
+
+    <!-- AC in / out -->
+    <path class="ac" d="M1320,170 H1420" marker-end="url(#arr)"/>
+    <text x="1330" y="162" class="lac">AC-out 230 V → sono</text>
+    <path class="ac" d="M1420,230 H1320" marker-end="url(#arr)"/>
+    <text x="1330" y="252" class="lac">AC-in ← boîtier élec</text>
+    <text x="1330" y="268" class="n">(cf. branchement-ac-boitier)</text>
+    <path class="sig" d="M1175,280 V330"/>
+    <text x="1185" y="310" class="n">VE.Bus → supervision (VE.Direct2InfluxDB)</text>
+  </g>
+
+  <!-- ============ MPPT PV ============ -->
+  <g>
+    <rect x="1030" y="380" width="290" height="130" class="box"/>
+    <text x="1050" y="410" class="t">Victron SmartSolar 150/35</text>
+    <text x="1050" y="430" class="s">MPPT · profil Li custom :</text>
+    <text x="1050" y="448" class="s">absorption 54,6 V · float 54,0 V/off</text>
+    <text x="1050" y="466" class="s">pas d'égalisation · cutoff T° basse</text>
+    <text x="1050" y="486" class="n">VE.Direct → passerelle kxkm_Ve.direct</text>
+    <path class="dcp" d="M1030,420 H726"/>
+    <path class="dcm" d="M1030,460 H786"/>
+    <text x="830" y="412" class="lbl">charge ≤ 35 A</text>
+
+    <rect x="1030" y="580" width="290" height="120" class="box"/>
+    <text x="1050" y="608" class="t">Champ PV — string 3S</text>
+    <text x="1050" y="628" class="s">3 × 425 W série ≈ 1275 Wc</text>
+    <text x="1050" y="646" class="s">Voc froid ≈ 135 V &lt; 150 V ✓ · Vmp ≈ 105 V</text>
+    <text x="1050" y="666" class="s">Fusible PV 15 A + sectionneur DC 1000 V</text>
+    <path class="pv" d="M1140,580 V510" marker-end="url(#arr)"/>
+    <path class="pv" d="M1210,580 V510" marker-end="url(#arr)"/>
+    <text x="1225" y="550" class="lpv">PV+ / PV−</text>
+  </g>
+
+  <!-- ============ CHARGEUR SECTEUR (option B) ============ -->
+  <g>
+    <rect x="840" y="640" width="150" height="100" class="box" stroke-dasharray="7 4"/>
+    <text x="855" y="668" class="t" font-size="14">NPB-750-48</text>
+    <text x="855" y="688" class="s">54,6 V / 10 A</text>
+    <text x="855" y="706" class="n">option B seulement</text>
+    <text x="855" y="722" class="n">(chargeur du MultiPlus sinon)</text>
+    <path class="dcp" d="M840,670 H726" stroke-dasharray="7 4"/>
+    <path class="dcm" d="M840,700 H786" stroke-dasharray="7 4"/>
+    <path class="ac" d="M1000,690 H990" />
+    <path class="ac" d="M990,690 H1010" marker-start="url(#arr)"/>
+    <text x="1016" y="694" class="lac">230 V ← départ « PowerCON Chargeur »</text>
+  </g>
+
+  <!-- legende -->
+  <g>
+    <rect x="30" y="800" width="1420" height="100" fill="#fafafa" stroke="#ccc"/>
+    <text x="50" y="828" class="t" font-size="14">Légende</text>
+    <line x1="150" y1="823" x2="200" y2="823" class="dcp"/><text x="208" y="828" class="s">DC +48 V</text>
+    <line x1="300" y1="823" x2="350" y2="823" class="dcm"/><text x="358" y="828" class="s">DC 0 V</text>
+    <line x1="440" y1="823" x2="490" y2="823" class="ac"/><text x="498" y="828" class="s">230 V AC</text>
+    <line x1="590" y1="823" x2="640" y2="823" class="pv"/><text x="648" y="828" class="s">PV DC</text>
+    <line x1="720" y1="823" x2="770" y2="823" class="sig"/><text x="778" y="828" class="s">signal / data</text>
+    <text x="50" y="858" class="s">Les deux chargeurs (MultiPlus/NPB et MPPT) partagent le bus : sources CC/CV limitées en courant, pas de diode-OR.</text>
+    <text x="50" y="878" class="s">La BMU répartit la charge/décharge entre packs (fermeture de voies) ; chaque BMS de pack reste le dernier garde-fou.</text>
+  </g>
+</svg>
