@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 880" font-family="Helvetica,Arial,sans-serif">
+  <style>
+    .col{fill:#fff;stroke:#222;stroke-width:2.5}
+    .blk{fill:#f7f7f7;stroke:#777;stroke-width:1.3}
+    .blkw{fill:#fff8e6;stroke:#b8860b;stroke-width:1.3}
+    .h{fill:#111;font-size:19px;font-weight:bold}
+    .sh{fill:#444;font-size:12.5px;font-style:italic}
+    .t{fill:#111;font-size:14px;font-weight:bold}
+    .s{fill:#333;font-size:12px}
+    .n{fill:#777;font-size:10.5px;font-style:italic}
+    .b{fill:#0d47a1;font-size:15px;font-weight:bold}
+    .warn{fill:#b8860b;font-size:11.5px;font-weight:bold}
+    .ok{fill:#2e7d32;font-size:11.5px;font-weight:bold}
+  </style>
+
+  <text x="30" y="42" font-size="24" font-weight="bold" fill="#111">power6tm — options de configuration comparées</text>
+  <text x="30" y="64" class="sh">Budgets hors packs 13s (à chiffrer une fois le pack de référence choisi) et hors port/TVA cartes</text>
+
+  <!-- ===== Colonne A ===== -->
+  <g>
+    <rect x="30" y="90" width="480" height="720" class="col"/>
+    <rect x="30" y="90" width="480" height="66" fill="#0d47a1"/>
+    <text x="54" y="118" class="h" fill="#fff">A — Sound system 15 kWh</text>
+    <text x="54" y="140" font-size="13" fill="#cfe3ff">pics 10 kW · redondance · cible finale</text>
+
+    <rect x="54" y="176" width="432" height="88" class="blk"/>
+    <text x="70" y="200" class="t">2× MultiPlus-II 48/3000/35-32 — parallèle VE.Bus</text>
+    <text x="70" y="220" class="s">4,8 kW continus · ≈ 11 kW crête · chargeur secteur 70 A</text>
+    <text x="70" y="238" class="s">transfert AC intégré (KM1 → bypass)</text>
+    <text x="70" y="255" class="ok">1 boîtier HS = show à 5,5 kW crête, pas de noir</text>
+
+    <rect x="54" y="280" width="432" height="72" class="blk"/>
+    <text x="70" y="304" class="t">PV : SmartSolar 150/70 + 2 strings 3×425 W</text>
+    <text x="70" y="324" class="s">2,55 kWc · charge 70 A · Li custom 54,6/54,0 V</text>
+    <text x="70" y="342" class="s">recharge 15 kWh ≈ 1 journée solaire</text>
+
+    <rect x="54" y="368" width="432" height="88" class="blk"/>
+    <text x="70" y="392" class="t">BMU : 4 cartes mères + 16 sous-cartes 48 V</text>
+    <text x="70" y="412" class="s">16 voies · pics : ~34 A/voie crête, ~10 A continus ✓</text>
+    <text x="70" y="430" class="s">chaînage RJ45 isolé, tête de bus ESP32</text>
+    <text x="70" y="448" class="n">fabrication ≈ 355 € (run 5 mères + 20 sous)</text>
+
+    <rect x="54" y="472" width="432" height="72" class="blk"/>
+    <text x="70" y="496" class="t">Bus DC 275 A crête</text>
+    <text x="70" y="516" class="s">fusible classe T 300 A · coupe-batterie 400 A</text>
+    <text x="70" y="534" class="s">70 mm² · barres cuivre · précharge 100 Ω</text>
+
+    <rect x="54" y="560" width="432" height="60" class="blk"/>
+    <text x="70" y="584" class="t">Supervision</text>
+    <text x="70" y="604" class="s">Cerbo GX (VE.Bus ×2 + VE.Direct) ou kxkm_Ve.direct</text>
+
+    <rect x="54" y="640" width="432" height="72" class="blk"/>
+    <text x="70" y="664" class="t">Usage</text>
+    <text x="70" y="684" class="s">Spectacle autonome complet, sono jusqu'à 10 kW crête,</text>
+    <text x="70" y="700" class="s">jusqu'à 16 packs (15 kWh et +)</text>
+
+    <rect x="54" y="730" width="432" height="52" fill="#0d47a1"/>
+    <text x="70" y="762" class="b" style="fill:#fff">Budget ≈ 3 800 € hors packs</text>
+  </g>
+
+  <!-- ===== Colonne B ===== -->
+  <g>
+    <rect x="540" y="90" width="480" height="720" class="col"/>
+    <rect x="540" y="90" width="480" height="66" fill="#2e7d32"/>
+    <text x="564" y="118" class="h" fill="#fff">B — Départ 4 kWh</text>
+    <text x="564" y="140" font-size="13" fill="#d3f0d5">pics ≤ 5 kW · évolutive vers A sans rien jeter</text>
+
+    <rect x="564" y="176" width="432" height="88" class="blk"/>
+    <text x="580" y="200" class="t">1× MultiPlus-II 48/3000/35-32</text>
+    <text x="580" y="220" class="s">2,4 kW continus · 5,5 kW crête · chargeur 35 A</text>
+    <text x="580" y="238" class="s">transfert AC intégré (KM1 → bypass)</text>
+    <text x="580" y="255" class="n">le 2ᵉ boîtier s'ajoute plus tard en parallèle VE.Bus</text>
+
+    <rect x="564" y="280" width="432" height="72" class="blk"/>
+    <text x="580" y="304" class="t">PV : SmartSolar 150/35 + 1 string 3×425 W</text>
+    <text x="580" y="324" class="s">1,3 kWc · charge 35 A · Li custom 54,6/54,0 V</text>
+    <text x="580" y="342" class="s">recharge 4 kWh ≈ 1 journée solaire</text>
+
+    <rect x="564" y="368" width="432" height="88" class="blk"/>
+    <text x="580" y="392" class="t">BMU : 1 carte mère + 4 sous-cartes 48 V</text>
+    <text x="580" y="412" class="s">4 voies · ~15 A continus/voie</text>
+    <text x="580" y="430" class="warn">⚠ plafonner la sono à ≈ 4–5 kW (4 voies)</text>
+    <text x="580" y="448" class="n">fabrication ≈ 285 € (run 5+5, mères en rab pour A)</text>
+
+    <rect x="564" y="472" width="432" height="72" class="blk"/>
+    <text x="580" y="496" class="t">Bus DC 140 A crête</text>
+    <text x="580" y="516" class="s">fusible MEGA 125 A · coupe-batterie 300 A</text>
+    <text x="580" y="534" class="s">35 mm² · précharge 100 Ω</text>
+
+    <rect x="564" y="560" width="432" height="60" class="blk"/>
+    <text x="580" y="584" class="t">Supervision</text>
+    <text x="580" y="604" class="s">VictronConnect BT + passerelle kxkm_Ve.direct</text>
+
+    <rect x="564" y="640" width="432" height="72" class="blk"/>
+    <text x="580" y="664" class="t">Usage</text>
+    <text x="580" y="684" class="s">Prototype + petits shows, validation banc</text>
+    <text x="580" y="700" class="s">(back-feed BMS, profils charge, précharge)</text>
+
+    <rect x="564" y="730" width="432" height="52" fill="#2e7d32"/>
+    <text x="580" y="762" class="b" style="fill:#fff">Budget ≈ 2 030 € hors packs</text>
+  </g>
+
+  <!-- ===== Colonne C ===== -->
+  <g>
+    <rect x="1050" y="90" width="480" height="720" class="col"/>
+    <rect x="1050" y="90" width="480" height="66" fill="#b8860b"/>
+    <text x="1074" y="118" class="h" fill="#fff">C — Budget tournée</text>
+    <text x="1074" y="140" font-size="13" fill="#f6e7bd">AliExpress · usage surveillé uniquement</text>
+
+    <rect x="1074" y="176" width="432" height="88" class="blkw"/>
+    <text x="1090" y="200" class="t">Hybride 6 kW 48 V tout-en-un (PowMr et clones)</text>
+    <text x="1090" y="220" class="s">onduleur + chargeur secteur + MPPT intégrés</text>
+    <text x="1090" y="238" class="s">~5 kW cont / ~10 kW crête annoncés</text>
+    <text x="1090" y="255" class="warn">⚠ compter la moitié en fiable · THD à mesurer</text>
+
+    <rect x="1074" y="280" width="432" height="72" class="blkw"/>
+    <text x="1090" y="304" class="t">PV : sur le MPPT intégré</text>
+    <text x="1090" y="324" class="s">1–2 strings selon modèle (60–150 V / ~60 A)</text>
+    <text x="1090" y="342" class="warn">⚠ absorption réglable à 54,6 V ? à vérifier AVANT achat</text>
+
+    <rect x="1074" y="368" width="432" height="88" class="blk"/>
+    <text x="1090" y="392" class="t">BMU : 1 carte mère + 4 sous-cartes 48 V</text>
+    <text x="1090" y="412" class="s">identique option B — la BMU reste le garde-fou</text>
+    <text x="1090" y="430" class="s">de mesure/commutation quel que soit l'onduleur</text>
+    <text x="1090" y="448" class="n">fabrication ≈ 285 € (run 5+5)</text>
+
+    <rect x="1074" y="472" width="432" height="72" class="blk"/>
+    <text x="1090" y="496" class="t">Bus DC</text>
+    <text x="1090" y="516" class="s">comme option B (fusible 125 A, 35 mm²)</text>
+    <text x="1090" y="534" class="s">précharge 100 Ω obligatoire</text>
+
+    <rect x="1074" y="560" width="432" height="60" class="blkw"/>
+    <text x="1090" y="584" class="t">Supervision</text>
+    <text x="1090" y="604" class="s">aucune exploitable — BMU/ESP32 seule source de télémétrie</text>
+
+    <rect x="1074" y="640" width="432" height="72" class="blkw"/>
+    <text x="1090" y="664" class="t">Usage</text>
+    <text x="1090" y="684" class="s">Dépannage / double de tournée surveillé,</text>
+    <text x="1090" y="700" class="s">après validation banc du réglage 54,6 V</text>
+
+    <rect x="1074" y="730" width="432" height="52" fill="#b8860b"/>
+    <text x="1090" y="762" class="b" style="fill:#fff">Budget ≈ 1 400–1 700 € hors packs</text>
+  </g>
+
+  <text x="30" y="850" class="n" font-size="12">Détail chiffré : docs/specs/2026-07-07-options-configurations.md · fabrication cartes : docs/sourcing/couts-fabrication-cartes.md · schéma détaillé option A : branchement-48v-systeme.svg</text>
+</svg>
