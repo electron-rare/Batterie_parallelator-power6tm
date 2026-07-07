@@ -121,6 +121,27 @@ enfichées, 3) RJ45 chaînés, 4) alim logique (packs débranchés) + scan I2C,
 5) raccordement des packs un par un, voies ouvertes, 6) fermeture des
 voies par le firmware (précharge sur la première voie si onduleur raccordé).
 
+## 5bis. Tête de bus — ESP32-S3-BOX-3
+
+La tête de bus moderne est une **ESP32-S3-BOX-3** (firmware `firmware-idf` :
+écran LVGL, BLE, MQTT/InfluxDB, OTA) posée sur son dock :
+
+| Signal | Broche Box-3 | Vers |
+|---|---|---|
+| I2C SDA (bus principal, 100 kHz) | **GPIO 41** (dock) | carte I2C_repeater → RJ45 → **J1 carte 1** |
+| I2C SCL | **GPIO 40** (dock) | idem |
+| GND | dock | commun avec la tête de chaîne |
+| Alim Box | USB-C 5 V | rail 5 V du buck de la carte 1 ou alim dédiée |
+| SD (persistance hors-ligne) | PMOD2 : CS 10, MOSI 11, CLK 12, MISO 13 | carte SD (logs InfluxDB offline) |
+| I2C bus 2 (optionnel, bit-bang) | GPIO 38/39 (Kconfig `BMU_I2C_BB_*`) | bus auxiliaire |
+
+Le scan I2C du §4 se lit sur la console série de la Box (`idf.py monitor`)
+ou sur son écran (page système). Firmware **48 V** :
+`idf.py -DSDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.defaults.48v" build flash`
+— sur une Box déjà utilisée en 24 V, **effacer la NVS** (seuils persistés).
+L'ancienne tête ESP32 (firmware PlatformIO v2) se câble au même point du
+bus ; côté 48 V, builder l'env `kxkm-s3-16MB-48v`.
+
 ## 6. Références croisées
 
 - Plan des ponts (vue de dessous) : [`plan-ponts-soudure.svg`](plan-ponts-soudure.svg)
