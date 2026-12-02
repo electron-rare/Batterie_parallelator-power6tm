@@ -1,5 +1,9 @@
 # Guide d'adressage (ponts de soudure) et de câblage des cartes BMU
 
+> ⚠ **Projet en développement — ne pas fabriquer.** Ce guide décrit le
+> schéma KiCad ; le PCB actuel en diffère sur plusieurs points (voir §5 et
+> l'[audit](../audit/2026-12-02-audit.md)).
+
 **Cartes concernées** : BMU v2 (24 V) et BMU-v2-48v — l'adressage et la
 connectique sont identiques. Connectivité extraite de la netlist KiCad
 (`hardware/BMU-v2-48v/`). Plan des ponts : `plan-ponts-soudure.svg`
@@ -7,8 +11,7 @@ connectique sont identiques. Connectivité extraite de la netlist KiCad
 
 ## 1. Principe
 
-Jusqu'à **4 cartes mères** partagent le même bus I2C (chaîné en RJ45,
-isolé par carte). Chaque carte porte **4 voies** (1 INA237 + 1 sous-carte
+Jusqu'à **4 cartes mères** partagent le même bus I2C (chaîné en RJ45). Chaque carte porte **4 voies** (1 INA237 + 1 sous-carte
 MOSFET par voie) et **1 TCA9535** (commande des FETs + LEDs). Toutes les
 adresses doivent être uniques sur le bus :
 
@@ -106,20 +109,61 @@ bus +BATT → bornier J11`.
 | Entrée pack − | **H1 / H2 / H3 / H4** | retour − de chaque pack (GND commun) |
 | Bus + | **J11** (bornier) | départ vers barre bus + (onduleur/chargeurs) |
 | Bus − | **J12** (bornier) | départ vers barre bus − |
-| Alim logique | **J3** | entrée buck (+BATT → LM5164 en 48 V / MCP16331 en 24 V) |
+| **J3 — « Manual ON »** | **J3** | cavalier de forçage, **pas une alimentation** (voir l'avertissement ci-dessous) |
 | Sous-carte MOSFET | **H15+H19** (v1), **H16+H20** (v2), **H17+H21** (v3), **H18+H22** (v4) | 2 embases IDC 10 pts par voie (courant réparti sur 10 broches) |
-| Commande sous-carte | **H23 / H24 / H25 / H26** | header 3 pts : +3,3 V · CMD · GND |
-| RJ45 **J1** | amont | vers la tête de bus (I2C_repeater + ESP32) ou la carte précédente — bus tamponné TCA9517 |
-| RJ45 **J2** | aval | vers la carte suivante (bus isolé ISO1540, alim VPS8505) |
+| Commande sous-carte | **H23 / H24 / H25 / H26** | header 3 pts : +3,3 V · CMD · GND — voir « Sens d'enfichage » |
+| RJ45 **J1** (schéma) | amont | vers la tête de bus (I2C_repeater + ESP32) ou la carte précédente — bus tamponné TCA9517 |
+| RJ45 **J2** (schéma) | aval | vers la carte suivante |
 
-Chaînage système : `tête de bus → J1(carte 1) ; J2(carte 1) → J1(carte 2) ;
-J2(carte 2) → J1(carte 3) ; J2(carte 3) → J1(carte 4)`. Câbles RJ45 droits
-blindés ; chaque carte flotte au potentiel de son pack (isolation par carte).
+> ⚠ **Écart PCB / schéma (J1, J2).** Le schéma décrit J1 et J2 en RJ45. Sur
+> le **PCB actuel**, J1 est une barrette 4 points et les RJ45 sont **J2 et
+> J4** ; le TCA9517 n'y figure pas. De plus, le schéma croise SDA et SCL
+> entre J1 (broche 3 = SDA) et J2 (broche 3 = SCL) : avec un câble droit,
+> une carte sur deux aurait son bus inversé. Ce croisement est **en cours
+> de correction** au schéma ; ne câbler aucune chaîne tant que le PCB n'est
+> pas resynchronisé.
+
+> ⛔ **J3 = « Manual ON » : hors procédure de mise en service.** J3 amène
+> +BATT au buck LM5164, puis le signal `/MANUAL_SW` vers un OU à diodes sur
+> la commande des 4 voies. J3 fermé : **les 4 voies se ferment et le
+> firmware ne peut plus en ouvrir aucune**, même sur surintensité. Ne jamais
+> le fermer en service. Au PCB actuel, J3.1 est de plus relié à l'entrée du
+> pack 1.
+
+**Sens d'enfichage de la sous-carte.** H23–H26 (3 points : +3,3 V, CMD,
+GND) s'accouplent à U1 de la sous-carte (2 points). L'accouplement n'est
+pas détrompé : décalé d'une broche, CMD se retrouve sur +3,3 V et la voie
+reste fermée en permanence. Repérer et respecter le sens avant d'enficher.
+
+**Fixation de la sous-carte.** Utiliser des **vis nylon** : les pastilles de
+drain de Q5 et Q7 sont à 0,13 et 0,15 mm des trous de fixation ; une vis
+métallique toucherait `/Drain` (au potentiel de la batterie voie fermée).
+
+**Alimentation de la logique.** Elle vient de la tête de bus : le net VCC
+arrive par les broches 5 à 8 des RJ45 (J1, J2 au schéma). Il alimente le
+côté chaîne (TCA9517, ISO1540 côté 1) et, par le convertisseur isolé
+VPS8505 + TR1 puis D5/D9, le rail local « +3,3 V » (INA237, TCA9535). Ce
+rail n'est pas régulé : sa tension réelle n'est pas établie (voir
+l'[audit](../audit/2026-12-02-audit.md)).
+
+**Isolation et masse.** J1, J2 et le TCA9517 sont du côté « chaîne » ;
+l'ISO1540 sépare la chaîne de la logique locale de la carte. La masse de
+la carte est le **bus −** (retour commun des packs), pas le potentiel de
+son pack.
+
+**Précharge.** La carte n'en porte pas : la précharge est **externe**
+(résistance 100 Ω/25 W shuntée par le sectionneur, voir
+[l'architecture](../specs/2026-07-07-power6tm-architecture.md)).
+
+Chaînage système (selon le schéma) : `tête de bus → J1(carte 1) ;
+J2(carte 1) → J1(carte 2) ; J2(carte 2) → J1(carte 3) ; J2(carte 3) →
+J1(carte 4)`. Câbles RJ45 droits blindés.
 
 Ordre de mise en service : 1) ponts + vérif ohmmètre, 2) sous-cartes
-enfichées, 3) RJ45 chaînés, 4) alim logique (packs débranchés) + scan I2C,
-5) raccordement des packs un par un, voies ouvertes, 6) fermeture des
-voies par le firmware (précharge sur la première voie si onduleur raccordé).
+enfichées (vis nylon, bon sens), 3) RJ45 chaînés, 4) alimentation de la
+logique par la tête de bus (packs débranchés) + scan I2C, 5) raccordement des packs un par un, voies
+ouvertes, 6) fermeture des voies par le firmware, avec la précharge
+externe si un onduleur est raccordé.
 
 ## 5bis. Tête de bus — ESP32-S3-BOX-3
 
@@ -131,12 +175,14 @@ La tête de bus moderne est une **ESP32-S3-BOX-3** (firmware `firmware-idf` :
 | I2C SDA (bus principal, 100 kHz) | **GPIO 41** (dock) | carte I2C_repeater → RJ45 → **J1 carte 1** |
 | I2C SCL | **GPIO 40** (dock) | idem |
 | GND | dock | commun avec la tête de chaîne |
-| Alim Box | USB-C 5 V | rail 5 V du buck de la carte 1 ou alim dédiée |
+| Alim Box | USB-C 5 V | alim USB dédiée (aucun connecteur 5 V sur la carte) |
 | SD (persistance hors-ligne) | PMOD2 : CS 10, MOSI 11, CLK 12, MISO 13 | carte SD (logs InfluxDB offline) |
 | I2C bus 2 (optionnel, bit-bang) | GPIO 38/39 (Kconfig `BMU_I2C_BB_*`) | bus auxiliaire |
 
 Le scan I2C du §4 se lit sur la console série de la Box (`idf.py monitor`)
-ou sur son écran (page système). Firmware **48 V** :
+ou sur son écran (page système). Le firmware n'est **pas dans ce dépôt** : il vient de l'amont
+[KXKM_Batterie_Parallelator](https://github.com/KomplexKapharnaum/KXKM_Batterie_Parallelator).
+Firmware **48 V** :
 `idf.py -DSDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.defaults.48v" build flash`
 — sur une Box déjà utilisée en 24 V, **effacer la NVS** (seuils persistés).
 L'ancienne tête ESP32 (firmware PlatformIO v2) se câble au même point du
@@ -148,4 +194,6 @@ bus ; côté 48 V, builder l'env `kxkm-s3-16MB-48v`.
 - Schémas système : [`../branchement/`](../branchement/)
 - Designs KiCad : [`../../hardware/`](../../hardware/)
 - Firmware : classe de tension 24/48 V (`BMU_PACK_CLASS` ESP-IDF,
-  `-DBATTERY_PACK_CLASS_48V` PlatformIO) — repo KXKM_Batterie_Parallelator.
+  `-DBATTERY_PACK_CLASS_48V` PlatformIO) — dans le dépôt amont
+  [KXKM_Batterie_Parallelator](https://github.com/KomplexKapharnaum/KXKM_Batterie_Parallelator).
+- Audit : [`../audit/2026-12-02-audit.md`](../audit/2026-12-02-audit.md)

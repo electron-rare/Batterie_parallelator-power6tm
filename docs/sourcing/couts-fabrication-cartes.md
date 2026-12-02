@@ -2,16 +2,23 @@
 
 **Date** : 2026-07-07 · Estimations **hors port (~15–30 $/commande) et hors
 TVA/douane (~20 % à l'import)**, barème JLCPCB économique 2 couches HASL +
-assemblage SMT économique. Le devis en ligne JLCPCB fait foi — les fichiers
-de fab de la sous-carte sont déjà prêts
-(`KXKM_Batterie_Parallelator/hardware/pcb-bmu-v2/BMU_switch_mosfet_48v/jlcpcb/`),
-ceux de la carte mère sont exportés aussi
-(`hardware/BMU-v2-48v/jlcpcb/` : gerbers UTC + BOM 32 lignes dont 20 avec
-LCSC + CPL 86 placements Top ; 12 réfs à compléter au devis).
+assemblage SMT économique. Le devis en ligne JLCPCB fait foi.
+
+> ⚠ **Ne pas commander sur ces fichiers.** Les deux cartes ne sont pas
+> fabricables en l'état (voir l'[audit](../audit/2026-12-02-audit.md)). La
+> carte mère est à **4 couches** : le barème 2 couches ci-dessous la
+> sous-estime et les gerbers In1/In2 manquent. Le BOM JLCPCB de la carte
+> mère ne correspond pas au PCB (U4, U8, U5 : défaut A2 de l'audit) ; ses
+> 32 lignes dont 20 avec LCSC et son CPL de 86 placements sont à refaire.
+> Les prix IRF5210 et INA237 sont sous-estimés de **+25 à 40 %** aux
+> petites quantités.
 
 ## 1. Sous-carte MOSFET 48 V (`BMU_switch_mosfet_48v`)
 
-38,0 × 85,5 mm · 2 couches · 21 placements SMT + 3 connecteurs TH.
+38,0 × 85,5 mm · 2 couches · 19 placements SMT + 3 connecteurs TH.
+R6/R7 (15 kΩ, 0402) dissipent ≈ 120 mW à 54,6 V : défaut A5 de l'audit,
+la puissance nominale de la référence C25756 n'est pas établie (0402
+courant : 62,5 mW).
 
 ### Composants (par carte)
 
@@ -39,7 +46,7 @@ Hypothèses : setup + pochoir ≈ 15 $/commande, ~4 références « Extended »
 
 ## 2. Carte mère BMU-v2-48v
 
-170 × 100 mm · 2 couches · ~120 placements SMT + connectique TH
+170 × 100 mm · **4 couches** · 86 placements SMT + connectique TH
 (2× RJ45, 8× embases IDC 10P femelles, borniers, headers).
 
 ### Composants principaux (par carte, BOM KiCad réelle — 40 lignes groupées)
@@ -52,7 +59,7 @@ Hypothèses : setup + pochoir ≈ 15 $/commande, ~4 références « Extended »
 | U4 | TCA9517ADGK (buffer I2C) | 1 | 0,60 | 0,60 | |
 | U6 | TCA9535PWR (GPIO expander) | 1 | 0,90 | 0,90 | |
 | U9 | LM5164DDAR (buck 100 V) | 1 | 2,20 | 2,20 | |
-| U8 + TR1 | Driver VPS8505 + transfo VPT85BB-01A | 1+1 | 1,8 + 5,0 | 6,80 | ⚠ transfo probablement hors catalogue JLC → consigne LCSC/DigiKey ou pose main |
+| U8 + TR1 | Driver VPS8505 + transfo VPT85BB-01A | 1+1 | 1,8 + 5,0 | 6,80 | ⚠ transfo VPSC, listé chez JLCPCB/LCSC (C2875071) : vérifier stock et assemblage au devis |
 | L1 | 100 µH 1,2 A (12×12) | 1 | 0,50 | 0,50 | |
 | D5, D9 | Diodes SMA 100 V | 2 | 0,04 | 0,08 | |
 | J1, J2 | RJ45 blindées (RC01061) | 2 | 0,40 | 0,80 | TH |
@@ -77,11 +84,13 @@ IDC + borniers, ~45 min/carte) ou +4 $/carte en assemblage TH JLC.
 
 - **INA237** : stock TI fluctuant — vérifier chez JLC au moment du devis,
   sinon INA238 (pin-compatible, plus précis) ou consigne LCSC.
-- **VPT85BB-01A** (transfo d'isolation) : niche Triad — quasi sûr hors
-  catalogue JLC : prévoir pose main (4 pads) ou consigne.
-- Gerbers/BOM/CPL de la carte mère exportés (rev A post-revue routage) —
-  12 réfs sans LCSC à matcher au devis (LM5164, TCA9535, L1, R précision,
-  gros condensateurs), cf. `hardware/BMU-v2-48v/jlcpcb/assembly/`.
+- **VPT85BB-01A** (transfo d'isolation) : fabricant VPSC, listé chez
+  JLCPCB/LCSC (C2875071) ; vérifier le stock et le mode d'assemblage au
+  devis.
+- BOM/CPL de la carte mère : 12 réfs sans LCSC à matcher au devis (LM5164,
+  TCA9535, L1, R précision, gros condensateurs), cf.
+  `hardware/BMU-v2-48v/jlcpcb/assembly/` — et refaire le BOM une fois le
+  PCB resynchronisé avec le schéma (audit, A2).
 
 ## 3. Besoin en cartes par option système
 
@@ -92,9 +101,9 @@ IDC + borniers, ~45 min/carte) ou +4 $/carte en assemblage TH JLC.
 | **C — tournée AliExpress** | 1 | 4 | idem B | idem B |
 
 \* hors port + TVA ≈ +25 % ; le run de B couvre déjà les mères de A (5 ≥ 4) :
-passer de B à A ne coûte que le run de sous-cartes supplémentaires (+16).
+passer de B à A ne coûte que le run de sous-cartes supplémentaires (+12, ou +11 avec la réserve du run de 5).
 
-La fabrication des cartes pèse **≈ 10 %** du budget système : l'essentiel
+La fabrication des cartes pèse **≈ 12 %** du budget système (≈ 355 € sur ≈ 2 940 €, option A) : l'essentiel
 reste l'électronique de puissance Victron et les panneaux (voir
 `comparatif-materiel.md` §6).
 
