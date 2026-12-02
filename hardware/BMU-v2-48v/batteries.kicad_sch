@@ -5300,7 +5300,8 @@
 		)
 		(uuid "70db8345-49d1-47c4-b86a-67946bc14584")
 	)
-	(label "+BAT_IN"
+	(hierarchical_label "+BAT_IN"
+		(shape passive)
 		(at 196.85 125.73 0)
 		(fields_autoplaced yes)
 		(effects
@@ -5626,6 +5627,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C25804"
+			(at 243.84 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" ""
 			(at 243.84 138.43 0)
 			(effects
@@ -5844,7 +5854,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
+		(property "Footprint" "easyeda2kicad:SOD-123F_L2.7-W1.6-LS3.8-RD"
 			(at 139.7 32.385 0)
 			(effects
 				(font
@@ -6372,6 +6382,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C23179"
+			(at 151.13 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" ""
 			(at 151.13 53.34 0)
 			(effects
@@ -6569,7 +6588,7 @@
 		(at 27.94 185.42 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -6654,7 +6673,7 @@
 		(at 67.31 157.48 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -6760,7 +6779,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
+		(property "Footprint" "easyeda2kicad:SOD-123F_L2.7-W1.6-LS3.8-RD"
 			(at 139.7 45.085 0)
 			(effects
 				(font
@@ -7087,7 +7106,7 @@
 		(at 67.31 185.42 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -7307,7 +7326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 199.39 138.43 0)
 			(effects
 				(font
@@ -7317,6 +7336,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 199.39 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 199.39 138.43 0)
 			(effects
 				(font
@@ -7463,7 +7491,7 @@
 		(at 27.94 157.48 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -7820,6 +7848,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C72041"
+			(at 151.13 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" ""
 			(at 151.13 62.23 0)
 			(effects
@@ -8007,6 +8044,15 @@
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina237.pdf"
 			(at 226.06 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C2864837"
+			(at 217.17 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)

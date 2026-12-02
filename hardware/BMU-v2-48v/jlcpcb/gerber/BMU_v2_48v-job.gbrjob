@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.3"
+      "Version": "10.0.8"
     },
-    "CreationDate": "2026-07-07T15:17:18+00:00"
+    "CreationDate": "2026-12-02T23:49:40+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -45,6 +45,16 @@
     {
       "Path": "BMU_v2_48v-F_Cu.gtl",
       "FileFunction": "Copper,L1,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "BMU_v2_48v-In1_Cu.g1",
+      "FileFunction": "Copper,L2,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "BMU_v2_48v-In2_Cu.g2",
+      "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {

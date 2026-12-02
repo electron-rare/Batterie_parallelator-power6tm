@@ -197,6 +197,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95f2b1e9-8533-4dba-98f2-e6e0d1bae824")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(unlocked yes)
@@ -376,7 +389,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "Manual_ON"
 			(at 0 4.87 0)
 			(layer "F.Fab")
 			(uuid "d4632c08-50f7-4a51-8115-121c8fc71b61")
@@ -415,7 +428,7 @@
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/06d45923-4ce2-4f33-8329-754a7544a0c4")
-		(sheetname "Racine")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -586,7 +599,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Batt_SW")
+			(net "/PACK1_IN")
 			(pinfunction "Pin_1")
 			(pintype "passive")
 			(uuid "40365824-193e-41be-a0a6-72368283f4ff")
@@ -657,6 +670,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C49678"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b52a76c5-f874-4923-b9eb-0514c9ed7bd1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(unlocked yes)
@@ -671,8 +697,8 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/0c53d1f5-23b9-4df7-960a-87153d98e45b")
-		(sheetname "Racine")
+		(path "/562b53ae-becb-4b16-893f-6c09974f0381")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -818,7 +844,7 @@
 			)
 		)
 	)
-	(footprint "C_1210_3225Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "0ab54555-1a2c-4dd2-83c0-94d45a8a6575")
 		(at 163.4 46.2 90)
@@ -935,7 +961,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -1.475 0 90)
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -943,7 +969,7 @@
 			(net "GND")
 			(uuid "f7feec3c-30cf-4815-9750-8da3a80690d5")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 1.475 0 90)
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -1019,7 +1045,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1034,7 +1060,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/0362b3ea-23fc-41b3-894d-b4abcef1a5d1")
-		(sheetname "Racine")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -1222,7 +1248,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1249,7 +1275,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/bd392d64-2e39-4fa1-9730-30613a628ea6")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/65e99138-2fca-4140-8c75-842e8eac1b91")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -1414,7 +1440,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "10k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "c6730251-b2eb-43aa-96ea-7b79cb062844")
@@ -1452,7 +1478,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/edc5686e-d605-4b7e-bae9-d09789e74b58")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/3a80d8ad-da6d-41e3-a02f-219f968f57a6")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -1637,6 +1663,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C72041"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91dc223f-8d0b-4702-9b6e-a7d4067db8bf")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1866,6 +1905,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C23138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e801966c-2317-4ba5-99b8-dea424bb0873")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -2064,6 +2116,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C2286"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f586629-816a-4a80-9c35-919eabf5467d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2288,6 +2353,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C2864837"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a895b30-7e75-42f6-8084-ae25273e0681")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2615,6 +2693,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C72043"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d4a92a0-af47-44d4-8f59-979b74a0944d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2993,7 +3084,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "212889d0-66ee-4823-94b3-c68fb6ef6fcc")
 		(at 175.3 32.6)
@@ -3032,7 +3123,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RON: fsw 202kHz"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3110,7 +3201,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -0.825 0)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -3118,7 +3209,7 @@
 			(net "GND")
 			(uuid "feea6b67-8363-4681-8d89-bcc38d91a8f4")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 0.825 0)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -3178,7 +3269,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3203,8 +3294,8 @@
 				)
 			)
 		)
-		(path "/dfb6c784-99a6-4eb4-b58d-e4c683d1f896")
-		(sheetname "Racine")
+		(path "/5a724b3a-c64e-4f10-a082-224840daae5b")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -3272,7 +3363,7 @@
 			(pintype "unspecified")
 			(uuid "902f03b6-d147-4f17-9936-cbf962c3483d")
 		)
-		(pad "2" thru_hole circle
+		(pad "1" thru_hole circle
 			(at -2.85 -7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -3283,7 +3374,7 @@
 			(pintype "unspecified")
 			(uuid "bf0ae31a-e7f7-4653-8f67-60c9603fe29e")
 		)
-		(pad "2" thru_hole circle
+		(pad "1" thru_hole circle
 			(at -2.85 7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -3294,7 +3385,7 @@
 			(pintype "unspecified")
 			(uuid "4d0d71fa-2f6c-4f37-81a4-a28b2710121a")
 		)
-		(pad "3" thru_hole circle
+		(pad "1" thru_hole circle
 			(at 2.85 -7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -3305,7 +3396,7 @@
 			(pintype "unspecified")
 			(uuid "2e7b3ad7-fb1d-46d5-8798-cfaf041987f7")
 		)
-		(pad "3" thru_hole circle
+		(pad "1" thru_hole circle
 			(at 2.85 7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -3316,7 +3407,7 @@
 			(pintype "unspecified")
 			(uuid "46e0ef86-e023-47fd-9362-bd3e713f3422")
 		)
-		(pad "4" thru_hole circle
+		(pad "1" thru_hole circle
 			(at 8.45 -7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -3327,7 +3418,7 @@
 			(pintype "unspecified")
 			(uuid "b6495923-f4a3-4381-a73f-4c2f8328d4fb")
 		)
-		(pad "4" thru_hole circle
+		(pad "1" thru_hole circle
 			(at 8.45 7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -3484,6 +3575,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C2864837"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b242b15a-1bc3-4c6c-bbad-dc305f7b2b5e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3734,7 +3838,7 @@
 			(size 1.45 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Batt_SW")
+			(net "/PACK1_IN")
 			(pinfunction "Vbus")
 			(pintype "input")
 			(uuid "36914104-8619-4123-9486-291656120d2c")
@@ -3810,6 +3914,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23179"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "969715be-36f9-4cf8-baf3-e9c41a6f3139")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4209,7 +4326,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "10k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "e4e20bf7-54ff-4e23-bec5-e731b1ebc15b")
@@ -4247,7 +4364,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/45ad6575-dada-44eb-b267-4078389b2a18")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/3a0cf292-94ce-4d65-ac1e-99051ecbf9f5")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -4432,6 +4549,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ed9d28a-edcd-456b-b6e9-8df7c3b9e3d6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4653,8 +4783,8 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/8f3fe27c-25e4-4e23-b9a6-e7db45cd1d54")
-		(sheetname "Racine")
+		(path "/ec979a37-b02f-424e-a187-20cf2d5ff54b")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5050,8 +5180,8 @@
 				)
 			)
 		)
-		(path "/b58ae5ad-0a7d-40d3-b363-59395c97191f")
-		(sheetname "Racine")
+		(path "/1738b9b2-5339-4980-b5ee-50ba75cf47a0")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5224,6 +5354,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "154407e9-4355-4070-9756-1fd83fb5179b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5430,7 +5573,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC Part" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c41d9e4-9c0f-4c9c-bc1d-417cb1eb0556")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "FB bas"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5442,7 +5598,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5456,8 +5612,8 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/f387eb62-c820-4ca9-9171-f11d848bf930")
-		(sheetname "Racine")
+		(path "/61761480-f572-40c7-a580-05a364e14959")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5658,7 +5814,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5673,7 +5829,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/03bce289-b991-4191-9a88-1160404a3b87")
-		(sheetname "Racine")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5857,6 +6013,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e6b133a-9eee-4f40-b9d4-916e951edd9e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6059,6 +6228,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "421031b4-d00f-4bc5-aab0-6dc7a7af3110")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6280,8 +6462,8 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/a79e56e4-b069-4ed0-b96a-72c951a4f42f")
-		(sheetname "Racine")
+		(path "/b5c24918-4c32-4322-8135-1c3ae7f32bb3")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -6555,7 +6737,7 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*Pad*")
-		(path "/8e75d9c9-36b3-4715-8008-0cb2c10c4fbe/30fc2eb3-3259-4887-9855-39fe228f2857")
+		(path "/8e75d9c9-36b3-4715-8008-0cb2c10c4fbe/2df05809-85b7-42cf-915e-0930ab700abf")
 		(sheetname "batteries3")
 		(sheetfile "batteries.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -6662,7 +6844,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/b5527763-7cd1-49c4-9b6e-25416fd6c3f4")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/98250463-2fe2-413d-9965-476de17d9058")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -6847,6 +7029,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C2286"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d343aa3-34e6-4576-a863-ceb58774802a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7076,7 +7271,20 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "LCSC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57040863-1ea7-4dbe-9a84-c96062ed161a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "couplage FB"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7089,7 +7297,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1648"
+		(property "LCSC" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7103,8 +7311,8 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/5ac4f8e4-8e03-41ab-a8bf-25be5c80db5f")
-		(sheetname "Racine")
+		(path "/787c41df-5337-4785-a9c1-805cc195dfa1")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7219,7 +7427,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -7228,7 +7436,7 @@
 			(pintype "passive")
 			(uuid "c5ebbea7-8687-413b-8dd6-60fd5b7c1fee")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -7292,6 +7500,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C15850"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6eef7223-9eab-4a08-9e1d-711993656ab8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(unlocked yes)
@@ -7306,8 +7527,8 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/6928df8b-975b-4547-98e6-956bb2924aa9")
-		(sheetname "Racine")
+		(path "/92b8e8d9-45fc-49bc-85b4-4adc274cd1b8")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7491,6 +7712,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "feaf4146-c614-4732-a321-6e02304c6edb")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8049,7 +8283,7 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*Pad*")
-		(path "/404fd779-052a-4b44-92bc-a9ff818e1713/30fc2eb3-3259-4887-9855-39fe228f2857")
+		(path "/404fd779-052a-4b44-92bc-a9ff818e1713/2df05809-85b7-42cf-915e-0930ab700abf")
 		(sheetname "batteries4")
 		(sheetfile "batteries.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -8246,7 +8480,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8271,8 +8505,8 @@
 				)
 			)
 		)
-		(path "/48504a31-462e-4491-8683-c8bc26a1b156")
-		(sheetname "Racine")
+		(path "/23be211e-a3b7-4e8d-8c6f-a13ac940f12f")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -8340,7 +8574,7 @@
 			(pintype "unspecified")
 			(uuid "91e01bfe-731a-409d-8d1f-d99f96f6b99e")
 		)
-		(pad "2" thru_hole circle
+		(pad "1" thru_hole circle
 			(at -2.85 -7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -8351,7 +8585,7 @@
 			(pintype "unspecified")
 			(uuid "f4276c6c-48ac-4ae1-9f9f-13a6f8124702")
 		)
-		(pad "2" thru_hole circle
+		(pad "1" thru_hole circle
 			(at -2.85 7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -8362,7 +8596,7 @@
 			(pintype "unspecified")
 			(uuid "bed80f2e-b96c-41cc-87f7-da66f5efd5a9")
 		)
-		(pad "3" thru_hole circle
+		(pad "1" thru_hole circle
 			(at 2.85 -7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -8373,7 +8607,7 @@
 			(pintype "unspecified")
 			(uuid "42ee3723-c6ed-4e5d-8b52-d3d8d0193b23")
 		)
-		(pad "3" thru_hole circle
+		(pad "1" thru_hole circle
 			(at 2.85 7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -8384,7 +8618,7 @@
 			(pintype "unspecified")
 			(uuid "e587c05a-27a6-4e45-b28e-f60732a35ae7")
 		)
-		(pad "4" thru_hole circle
+		(pad "1" thru_hole circle
 			(at 8.45 -7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -8395,7 +8629,7 @@
 			(pintype "unspecified")
 			(uuid "3368ba41-8fae-4072-a2e4-2da746967e57")
 		)
-		(pad "4" thru_hole circle
+		(pad "1" thru_hole circle
 			(at 8.45 7)
 			(size 5.2 5.2)
 			(drill 4.199992)
@@ -8446,6 +8680,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C2864837"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "703470b2-42aa-41ca-975f-04a93aed07eb")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9163,7 +9410,7 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*Pad*")
-		(path "/9b15f43a-be76-42f8-a3fd-d61e4c342bdb/30fc2eb3-3259-4887-9855-39fe228f2857")
+		(path "/9b15f43a-be76-42f8-a3fd-d61e4c342bdb/2df05809-85b7-42cf-915e-0930ab700abf")
 		(sheetname "batteries1")
 		(sheetfile "batteries.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -9252,6 +9499,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4024ded3-7086-405d-bbe2-506f1acbefe1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9473,8 +9733,8 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/0107222d-0696-4a9e-830a-14ef4fd4a4c1")
-		(sheetname "Racine")
+		(path "/f82d5906-c995-42d7-b45d-cf0a97b74313")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -9941,7 +10201,7 @@
 				)
 			)
 		)
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/ec215419-8c6f-424e-bfda-2ca617d1345a")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/d4c877bd-62ba-422a-adca-55f94fecdb7f")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr through_hole)
@@ -10376,7 +10636,7 @@
 			)
 		)
 	)
-	(footprint "HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm"
+	(footprint "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm"
 		(layer "F.Cu")
 		(uuid "886f9882-17d2-40f6-ac0c-18800f0031ea")
 		(at 173.55 36.3 180)
@@ -10415,7 +10675,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "buck 100V synchrone - Manual ON 5V"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -10728,6 +10988,7 @@
 			(size 1.6 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U9-PGOOD-Pad6)")
 			(uuid "44341995-ec8b-4f39-8dc6-99ad02430a86")
 		)
 		(pad "7" smd roundrect
@@ -10831,7 +11092,7 @@
 				)
 			)
 		)
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/e1a3fe27-f425-42ef-9be1-09a557c886da")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/c2dbae49-07f2-41cf-a77d-793887d63491")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr through_hole)
@@ -11308,6 +11569,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C23138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "395ff20a-eda4-4b17-91e3-92cfea207fb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -11506,6 +11780,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8f26ee7-0506-42b4-857a-c12756f1506a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11737,7 +12024,7 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/895db5a9-f8ca-4683-b06d-f6aba092208b")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/c14ccf75-a310-4dc2-b515-574412093a04")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -11988,7 +12275,7 @@
 			)
 		)
 	)
-	(footprint "C_0603_1608Metric"
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "92beb60b-84a2-4bd1-82f2-461a18b1278c")
 		(at 168.3 36.4)
@@ -12027,7 +12314,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "bootstrap"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12105,7 +12392,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -12113,7 +12400,7 @@
 			(net "/SW_NODE")
 			(uuid "e42906c0-01d7-4901-aa72-1dbc156b789a")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -12171,6 +12458,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C130204"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23b7ecfd-e3e2-4e52-86e1-8d6fa86e609b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12827,6 +13127,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C21190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c3a9ff7-599b-44c8-9b6b-9896826663da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -12841,7 +13154,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/1872dc14-f1e7-42c0-a742-2d0f8f199694")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/8459c502-33a2-421e-bd46-5f1c5569d3bc")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -13026,6 +13339,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C2286"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b301a5c-aa3e-401b-96ba-bfd3db169f90")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13862,6 +14188,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2864837"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57bdcb6b-797e-4752-b0c4-1b05cfba5ae9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(unlocked yes)
@@ -14203,7 +14542,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/b41a0662-6334-47f8-ba00-e269bceef327")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/215db04f-185c-4b30-b189-b8019d519b19")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -14319,7 +14658,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -14328,7 +14667,7 @@
 			(pintype "passive")
 			(uuid "57e20ff5-62ea-4a26-b22d-55c31ddfa893")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -14388,6 +14727,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1e944fb-ab22-4a56-898e-5d6802bdd421")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14590,6 +14942,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50982ca9-4f90-4fd7-a756-901164224d12")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14810,8 +15175,8 @@
 			)
 		)
 		(property ki_fp_filters "CP_*")
-		(path "/95d372fd-40b3-4ca0-94e7-14d809ca9a1a")
-		(sheetname "Racine")
+		(path "/c4882fbb-175a-4fd3-878e-db37d1a2ccc7")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -15374,7 +15739,7 @@
 			)
 		)
 	)
-	(footprint "L_10.4x10.4_H4.8"
+	(footprint "Inductor_SMD:L_10.4x10.4_H4.8"
 		(layer "F.Cu")
 		(uuid "c2b8cf21-a5c3-413d-b407-44f160a4206d")
 		(at 170.6 45.6 90)
@@ -15415,7 +15780,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Isat > 1.2A"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15623,14 +15988,14 @@
 				)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -4.15 0 90)
 			(size 2.7 3.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/MANUAL_SW")
 			(uuid "4ac1631b-1a6c-4523-a2ec-99350b2730cc")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 4.15 0 90)
 			(size 2.7 3.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -15688,6 +16053,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C2286"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f13e754-f4de-43de-a758-b17cf675126b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15913,6 +16291,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c33da804-f6f2-4d6c-bdb0-b60192f9d49e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16147,7 +16538,7 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/9c1464d2-7f27-43e9-b252-c6311fb979ff")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/b8bdb126-43be-4e0a-b398-c8c3dcaba7bd")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -16331,6 +16722,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23179"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "786541a4-3f52-4caf-9fdd-347f5a281cd6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16533,6 +16937,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C72043"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "757b9ec3-8d49-42f4-822c-5dab11012f0b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16762,6 +17179,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b405d574-8a70-48e0-89c9-a848fffb2df5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -16987,8 +17417,8 @@
 				)
 			)
 		)
-		(path "/96da929d-201a-4325-8e14-d9d60355ed3d")
-		(sheetname "Racine")
+		(path "/f6056522-5e35-4bd6-a6cf-3f5bec6f4eb0")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -17208,7 +17638,7 @@
 			)
 		)
 	)
-	(footprint "C_1210_3225Metric"
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "d320caec-a965-4553-a6ff-692551c24bda")
 		(at 163.4 41.5 90)
@@ -17325,7 +17755,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -1.475 0 90)
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -17333,7 +17763,7 @@
 			(net "GND")
 			(uuid "17fa1200-b542-4aca-a700-f3d10639ff3b")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 1.475 0 90)
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -17392,6 +17822,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5db6319-d579-4cfd-9328-3baebfdad8ad")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17594,6 +18037,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C72041"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d93c88c-b3c4-4f79-98c1-ecbee1827a71")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17926,7 +18382,7 @@
 			(at -4.67 -1.95 180)
 			(size 4 5.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Batt_SW")
+			(net "/PACK1_IN")
 			(pinfunction "1")
 			(pintype "unspecified")
 			(uuid "9290e88e-1e33-4a42-a679-6798f700664a")
@@ -17971,262 +18427,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-		(layer "F.Cu")
-		(uuid "d9a9a566-7d2d-4a49-ae2b-0945cdb94211")
-		(at 183.5 34.05 180)
-		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
-		(tags "Through hole pin header THT 1x02 2.54mm single row")
-		(property "Reference" "J5"
-			(at 0 -2.33 0)
-			(layer "F.SilkS")
-			(uuid "e3925028-0cfb-4712-b3d9-5763c87942a2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 0 4.87 0)
-			(layer "F.Fab")
-			(uuid "9bae9028-6e7b-485c-b4ab-01521535fed1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a25eb399-b7cf-4158-88e3-195293cee132")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9eec0f38-23d3-4ab0-8804-6c5bccecef46")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/565b7eb6-2882-42d3-a98b-a5c4fa27189f")
-		(sheetname "Racine")
-		(sheetfile "BMU_v2_48v.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start 1.33 1.27)
-			(end 1.33 3.87)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "13367d55-42c3-4990-a94e-6c767c5d93c4")
-		)
-		(fp_line
-			(start -1.33 3.87)
-			(end 1.33 3.87)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "d89e8cc7-3cec-4548-95d9-64c876a6e95d")
-		)
-		(fp_line
-			(start -1.33 1.27)
-			(end 1.33 1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "eba20f39-727b-424a-8c23-83be42a6ad70")
-		)
-		(fp_line
-			(start -1.33 1.27)
-			(end -1.33 3.87)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f50987e0-16dc-4f09-8146-a93fee179075")
-		)
-		(fp_line
-			(start -1.33 0)
-			(end -1.33 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "31ebc82b-52d6-40e6-a637-cdcc1e9c2537")
-		)
-		(fp_line
-			(start -1.33 -1.33)
-			(end 0 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c1c0c474-7a5e-48a5-a432-17943475b420")
-		)
-		(fp_line
-			(start 1.8 4.35)
-			(end 1.8 -1.8)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "7dbe8cf1-2506-4da3-9785-d18f838e85c0")
-		)
-		(fp_line
-			(start 1.8 -1.8)
-			(end -1.8 -1.8)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "9effb050-5d2d-4a32-bcf1-1f63a84cffe1")
-		)
-		(fp_line
-			(start -1.8 4.35)
-			(end 1.8 4.35)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "5fa2a2ea-91b9-4864-bd60-428d96351dc5")
-		)
-		(fp_line
-			(start -1.8 -1.8)
-			(end -1.8 4.35)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "db467951-a38f-4447-b08b-95957c2c704d")
-		)
-		(fp_line
-			(start 1.27 3.81)
-			(end -1.27 3.81)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "61727522-8548-453b-84de-46e984b4effa")
-		)
-		(fp_line
-			(start 1.27 -1.27)
-			(end 1.27 3.81)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "2849ed51-4465-49e7-89ce-cb6260f4e139")
-		)
-		(fp_line
-			(start -0.635 -1.27)
-			(end 1.27 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "0bd141c3-a64f-4ce8-9114-347deb8b1828")
-		)
-		(fp_line
-			(start -1.27 3.81)
-			(end -1.27 -0.635)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "011f6a79-ae83-4ebc-9bc8-5d9b24bda099")
-		)
-		(fp_line
-			(start -1.27 -0.635)
-			(end -0.635 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "3eb978a3-105a-4798-bd55-05047de41581")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 1.27 90)
-			(layer "F.Fab")
-			(uuid "c1218096-1b58-459c-9b14-37669e1f289f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole rect
-			(at 0 0 180)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "/Batt_SW")
-			(pinfunction "Pin_1")
-			(pintype "passive")
-			(uuid "84aaeb28-ad6e-430f-a593-8963f3c055e0")
-		)
-		(pad "2" thru_hole oval
-			(at 0 2.54 180)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(J3-Pin_2)")
-			(pinfunction "Pin_2")
-			(pintype "passive")
-			(uuid "5ffccacb-cb0a-4173-a7c3-126041e52c01")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
+
 	(footprint "MountingHole:MountingHole_5mm_Pad"
 		(layer "F.Cu")
 		(uuid "de06af9f-3f13-431c-9523-8d9dd84dfbb5")
@@ -18327,7 +18528,7 @@
 			(drill 5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Batt_SW")
+			(net "/PACK1_IN")
 			(pinfunction "1")
 			(pintype "input")
 			(uuid "5b441620-3b56-4449-9da7-b019c2a34e2d")
@@ -18372,6 +18573,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23179"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ddbaeab-e555-4379-9b5a-3600412d916a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18578,7 +18792,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FB haut: 5.0V"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18604,8 +18818,8 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/23e1c22a-840d-4b5a-8dae-53c17f6134a7")
-		(sheetname "Racine")
+		(path "/0bf3834d-d497-4094-8ed9-ad84c9627dfc")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -18720,7 +18934,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -18729,7 +18943,7 @@
 			(pintype "passive")
 			(uuid "08b23841-e078-4042-bdca-d7ac5e10deff")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -18978,7 +19192,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18992,9 +19206,9 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/2d06aee1-ad23-41ef-aa48-2f51813fd5cd")
-		(sheetname "Racine")
-		(sheetfile "BMU_v2_48v.kicad_sch")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/8c3e6f5c-d041-4d7f-a425-152b43aee860")
+		(sheetname "I2C")
+		(sheetfile "I2C.kicad_sch")
 		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19257,6 +19471,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C28323"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87f5aeed-6f3a-4fc7-b8db-4335b598cc32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 270)
 			(unlocked yes)
@@ -19271,8 +19498,8 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/02c5d68b-790b-4c42-b247-546195e8b071")
-		(sheetname "Racine")
+		(path "/b3aa47c4-9d68-4ec4-a880-26c922c4a7a9")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -19460,6 +19687,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C21190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a181c987-3fc2-4ac4-be35-f2cfceec64e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -19474,7 +19714,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/10b34419-1eab-4fcd-bc0c-ab44eea01e63")
+		(path "/1be4d037-60d5-40c9-9b3a-95c3bd9a4ba1/042d4568-f619-4aad-83b8-4d65290e0799")
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(attr smd)
@@ -19854,6 +20094,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0257cb0-7f0f-4359-9b41-8c397ba46b61")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 180)
 			(unlocked yes)
@@ -20053,6 +20306,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C72041"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e26374f-b3ca-43e8-974c-c485d7899643")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20512,6 +20778,19 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C23138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12c90e09-80b2-46d3-a077-8c5813e5154f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 0 0 90)
 			(unlocked yes)
@@ -20729,7 +21008,7 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*Pad*")
-		(path "/ede9b4b7-549c-4a0a-90de-aef8f304e75f/30fc2eb3-3259-4887-9855-39fe228f2857")
+		(path "/ede9b4b7-549c-4a0a-90de-aef8f304e75f/2df05809-85b7-42cf-915e-0930ab700abf")
 		(sheetname "batteries2")
 		(sheetfile "batteries.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -20817,6 +21096,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C72043"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1ab94a3-2840-4aee-848f-ee9b527eb963")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -21041,6 +21333,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C72043"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc0ba4a2-6c0b-468f-981b-74ad3297e85a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -21514,8 +21819,8 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/3fddbad4-f75f-4f76-9494-8598b24e6df7")
-		(sheetname "Racine")
+		(path "/494574f0-e6a2-4171-b0a8-ccf46a3478be")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -21661,7 +21966,7 @@
 			)
 		)
 	)
-	(footprint "R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f0ee9686-8bb6-452b-960a-b64bd25fad2b")
 		(at 162.3 37.5 90)
@@ -21700,7 +22005,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ripple type 3"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21778,7 +22083,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -21786,7 +22091,7 @@
 			(net "/RIP")
 			(uuid "cf260ca9-c993-446d-8b55-939725d9d44e")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -21807,7 +22112,7 @@
 			)
 		)
 	)
-	(footprint "C_0603_1608Metric"
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f4d06b77-5479-4355-8244-60e91c62b83e")
 		(at 164.8 36.4)
@@ -21846,7 +22151,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ripple type 3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21924,7 +22229,7 @@
 				)
 			)
 		)
-		(pad "1" smd roundrect
+		(pad "2" smd roundrect
 			(at -0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -21932,7 +22237,7 @@
 			(net "/MANUAL_SW")
 			(uuid "db225995-537f-447f-a665-424829b174e5")
 		)
-		(pad "2" smd roundrect
+		(pad "1" smd roundrect
 			(at 0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -21991,6 +22296,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C72041"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13f170b2-977e-4a52-98b8-818783489414")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -22216,6 +22534,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C23179"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb354dd8-7794-4ee3-b2ac-810700d6ed09")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -22446,7 +22777,7 @@
 		(sheetname "batteries4")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -22720,7 +23051,7 @@
 		(sheetname "batteries4")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -23187,7 +23518,7 @@
 		(sheetname "batteries3")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -23461,7 +23792,7 @@
 		(sheetname "batteries2")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -23733,7 +24064,7 @@
 		(sheetname "batteries1")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -24005,7 +24336,7 @@
 		(sheetname "batteries1")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -24772,7 +25103,7 @@
 		(sheetname "batteries4")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -25044,7 +25375,7 @@
 		(sheetname "batteries1")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -26216,7 +26547,7 @@
 		(sheetname "batteries2")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -26678,8 +27009,8 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/4818c4d3-de64-4465-a211-423a6035aedd")
-		(sheetname "Racine")
+		(path "/3af45996-d94c-4073-8fc1-e25f1c00355f")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(clearance 1.5)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -26787,8 +27118,8 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/163e459e-6693-4528-95ca-8175b916775a")
-		(sheetname "Racine")
+		(path "/9d25451a-df91-4eac-8944-62213cd86716")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(clearance 1.5)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -26842,7 +27173,7 @@
 		(at 30 116 180)
 		(descr "Mounting Hole 2.7mm, no annular, M2.5")
 		(tags "mounting hole 2.7mm no annular m2.5")
-		(property "Reference" "HM4"
+		(property "Reference" "HM5"
 			(at 0 3.7 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -26896,8 +27227,8 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/4818c4d3-de64-4465-a211-423a6035aedd")
-		(sheetname "Racine")
+		(path "/31096bdc-c5af-47af-9db0-bb494a31f7a9")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(clearance 1.5)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -26951,7 +27282,7 @@
 		(at 30 26 180)
 		(descr "Mounting Hole 2.7mm, no annular, M2.5")
 		(tags "mounting hole 2.7mm no annular m2.5")
-		(property "Reference" "HM4"
+		(property "Reference" "HM6"
 			(at 0 3.7 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -27005,8 +27336,8 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/4818c4d3-de64-4465-a211-423a6035aedd")
-		(sheetname "Racine")
+		(path "/ce570bf2-ce68-457c-a41a-08649fe67cc1")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(clearance 1.5)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -27119,7 +27450,7 @@
 		(sheetname "batteries2")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -27393,7 +27724,7 @@
 		(sheetname "batteries2")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -27667,7 +27998,7 @@
 		(sheetname "batteries3")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -27939,7 +28270,7 @@
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.05 -0.3)
@@ -28535,7 +28866,7 @@
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.05 -0.3)
@@ -28833,7 +29164,7 @@
 		(sheetname "batteries4")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -29404,7 +29735,7 @@
 		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/747ae618-57bb-48b0-9a6e-5522f80eab09")
-		(sheetname "Racine")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(clearance 1.5)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -29813,8 +30144,8 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/2f692d7b-0959-444b-949d-dae7a196dd67")
-		(sheetname "Racine")
+		(path "/7e2e9e84-1bd5-45f6-81fa-54bef9fe60da")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(clearance 1.5)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -29925,7 +30256,7 @@
 		(sheetname "I2C")
 		(sheetfile "I2C.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.05 -0.3)
@@ -30164,7 +30495,7 @@
 		(at 178.5 79.4983 180)
 		(descr "Mounting Hole 2.7mm, no annular, M2.5")
 		(tags "mounting hole 2.7mm no annular m2.5")
-		(property "Reference" "HM4"
+		(property "Reference" "HM7"
 			(at 0 3.7 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -30218,8 +30549,8 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/4818c4d3-de64-4465-a211-423a6035aedd")
-		(sheetname "Racine")
+		(path "/c70290b5-5954-4b19-a3a6-55571515f1a4")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(clearance 1.5)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -30525,7 +30856,7 @@
 		(sheetname "batteries3")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -30740,7 +31071,7 @@
 		(at 180 26 180)
 		(descr "Mounting Hole 2.7mm, no annular, M2.5")
 		(tags "mounting hole 2.7mm no annular m2.5")
-		(property "Reference" "HM4"
+		(property "Reference" "HM8"
 			(at 0 3.7 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -30794,8 +31125,8 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/4818c4d3-de64-4465-a211-423a6035aedd")
-		(sheetname "Racine")
+		(path "/c0727a63-7e84-4320-84c4-251d2b32edc4")
+		(sheetname "BMU_v2_48v")
 		(sheetfile "BMU_v2_48v.kicad_sch")
 		(clearance 1.5)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -31207,7 +31538,7 @@
 		(sheetname "batteries3")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -31479,7 +31810,7 @@
 		(sheetname "batteries1")
 		(sheetfile "batteries.kicad_sch")
 		(zone_connect 1)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.05 0.3)
@@ -32797,7 +33128,7 @@
 		(end 69.525 84)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "5e7ef25c-9db6-478b-b1aa-9fea4664c0f3")
 	)
 	(segment
@@ -32805,7 +33136,7 @@
 		(end 69.75 84.225)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "7c24026d-6abd-4f1c-9665-4e6e4fadd0f9")
 	)
 	(segment
@@ -32813,8 +33144,16 @@
 		(end 69.75 95.2)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "f65ccdb8-51c5-445f-b8cf-271fdceac0fe")
+	)
+	(via
+		(at 183.5 34.05)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "/PACK1_IN")
+		(uuid "b6eb8b1e-033f-439d-b5bc-615de840f75b")
 	)
 	(via
 		(at 66 100)
@@ -32831,7 +33170,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "0040ad16-12ac-47e2-b478-23a44074951a")
 	)
 	(via
@@ -32849,7 +33188,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "09dd0ad8-8312-400d-8c8d-bdd84ca1a748")
 	)
 	(via
@@ -32867,7 +33206,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "20d5ca0e-5483-46c4-ba4d-949e44e48905")
 	)
 	(via
@@ -32885,7 +33224,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "20e68d8c-c7ff-4c7b-9a93-9816710b5372")
 	)
 	(via
@@ -32903,7 +33242,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "2140f936-ebfa-4c0c-a585-6700800c0ac2")
 	)
 	(via
@@ -32921,7 +33260,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "2f81a785-7cc3-45a2-85ad-f39ed40e896f")
 	)
 	(via
@@ -32939,7 +33278,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "30d9c3ed-13ce-4a69-88a8-30672726a2a5")
 	)
 	(via
@@ -32957,7 +33296,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "30f82b0d-9af0-43fb-aa2c-213b4ba9d751")
 	)
 	(via
@@ -32975,7 +33314,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "310696c8-fe96-4de8-8540-5318f9ecdeff")
 	)
 	(via
@@ -32993,7 +33332,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "361134a8-5d7e-40c5-880f-f1fec37c7383")
 	)
 	(via
@@ -33011,7 +33350,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "3703d0aa-38c2-4364-a94a-0e9d62947aa5")
 	)
 	(via
@@ -33029,7 +33368,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "3900f45c-2afd-410b-99aa-5492197eec1d")
 	)
 	(via
@@ -33047,7 +33386,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "39075ba0-9fe2-4e2a-ab61-f94f9fbf3570")
 	)
 	(via
@@ -33065,7 +33404,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "393a7cf6-4ab6-43e6-af9f-20e9ae43ef2d")
 	)
 	(via
@@ -33083,7 +33422,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "41185d11-b333-43ee-9e17-3e71e58ebcf8")
 	)
 	(via
@@ -33101,7 +33440,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "44ef3b92-a6f2-46f5-8d94-cc8fb20cae24")
 	)
 	(via
@@ -33119,7 +33458,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "45058e73-0d4b-4d81-a290-f12c245f4cd5")
 	)
 	(via
@@ -33137,7 +33476,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "4ab1343e-6db5-42f1-a0b5-d9d4fc3f011a")
 	)
 	(via
@@ -33155,7 +33494,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "63f00e41-315c-4249-ae59-e816bfa5d090")
 	)
 	(via
@@ -33173,7 +33512,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "64355ca6-e9f2-4b73-98fe-64b77d30031a")
 	)
 	(via
@@ -33191,7 +33530,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "6842a9fb-6199-413f-98f8-de382a313e3d")
 	)
 	(via
@@ -33209,7 +33548,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "7321f7d9-9b29-48f4-bcdb-76c9c0eab1b1")
 	)
 	(via
@@ -33227,7 +33566,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "73940098-fb4d-4aa9-bfe3-aa15def1a089")
 	)
 	(via
@@ -33245,7 +33584,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "7597d370-01cc-4a26-a1b1-17e4a4f5f9ee")
 	)
 	(via
@@ -33263,7 +33602,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "7a2ea677-c59f-4a20-a0d0-5438c8afcadf")
 	)
 	(via
@@ -33281,7 +33620,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "7b8c2c8e-3fb4-4313-8f66-9c09c1189824")
 	)
 	(via
@@ -33299,7 +33638,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "831dbcac-1d40-467e-95a2-d8ec28f88e70")
 	)
 	(via
@@ -33317,7 +33656,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "8ac2fde3-b59e-4853-a932-a49c7945a77f")
 	)
 	(via
@@ -33335,7 +33674,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "8e1fac26-3ddc-4b3f-ab11-4e7d0b3f46d7")
 	)
 	(via
@@ -33353,7 +33692,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "9089d8a9-4f7d-4aab-915c-890fc0ea011f")
 	)
 	(via
@@ -33371,7 +33710,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "9c33a779-5c4b-4fcb-b87e-d65588e032df")
 	)
 	(via
@@ -33389,7 +33728,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "a7c9e271-aa8b-4bb4-ac90-2c8b594b5abb")
 	)
 	(via
@@ -33407,7 +33746,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "affed961-c3af-4e6d-bc52-175f221fb6aa")
 	)
 	(via
@@ -33425,7 +33764,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "b09d76cf-0597-4f22-bfd3-c007a5c13545")
 	)
 	(via
@@ -33443,7 +33782,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "b27984ea-b8f8-40a7-b2ca-b2bbef65d473")
 	)
 	(via
@@ -33461,7 +33800,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "b280b278-4b94-4213-8743-2feb4b31d40a")
 	)
 	(via
@@ -33479,7 +33818,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "b653cb8e-d8ab-4f72-a992-f6eeab669e72")
 	)
 	(via
@@ -33497,7 +33836,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "b81bd0a0-40b0-42fe-ad45-48e81ddac803")
 	)
 	(via
@@ -33515,7 +33854,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "bb0a66a6-7b97-42d6-aad9-2589dac5c00b")
 	)
 	(via
@@ -33533,7 +33872,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "c4bf784a-9b54-40d0-b458-589bcdce7c8a")
 	)
 	(via
@@ -33551,7 +33890,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "dbe5a3d3-8847-41a5-a4cb-a7a29708179e")
 	)
 	(via
@@ -33569,7 +33908,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "dd768eb6-616e-45cb-aa0a-849730a19ba9")
 	)
 	(via
@@ -33587,7 +33926,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "e06d5414-e6f5-4963-9d58-739617ce2176")
 	)
 	(via
@@ -33605,7 +33944,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "e2bcd209-aea2-48d1-8a06-67aad5a7737f")
 	)
 	(via
@@ -33623,7 +33962,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "e3180922-017e-46ff-b039-7358872fb855")
 	)
 	(via
@@ -33641,7 +33980,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "ebf361d8-7074-4b57-9508-2f62a09b7284")
 	)
 	(via
@@ -33659,7 +33998,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "f7469333-692a-4ac6-848f-d17d59def27f")
 	)
 	(via
@@ -33677,7 +34016,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "fe91b408-4864-4d1a-a294-6424d2a9fe37")
 	)
 	(segment
@@ -33685,7 +34024,7 @@
 		(end 179.5 34.05)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "ff04ef91-2bb1-471f-8489-04dd2ecea767")
 	)
 	(segment
@@ -33693,7 +34032,7 @@
 		(end 186.25 24.25)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "0739842e-9744-4440-8186-539dcbd07d8a")
 	)
 	(segment
@@ -33701,7 +34040,7 @@
 		(end 69.5 78.5)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "174fdf41-d185-4a7a-a6ef-511ab3b90b2b")
 	)
 	(segment
@@ -33709,7 +34048,7 @@
 		(end 73.5 22.5)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "188ea8ef-3ec4-4125-8eff-1afbbf55e9b3")
 	)
 	(segment
@@ -33717,7 +34056,7 @@
 		(end 73.25 22.75)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "6033cd54-5108-450d-8ee6-dc4ecca0df75")
 	)
 	(segment
@@ -33725,7 +34064,7 @@
 		(end 184.5 22.5)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "6736bc8e-edd5-49db-b5a0-eabef5e72205")
 	)
 	(segment
@@ -33733,7 +34072,7 @@
 		(end 185.95 34.05)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "70407157-6e29-4190-9c0e-fb3dcf9fa12c")
 	)
 	(segment
@@ -33741,7 +34080,7 @@
 		(end 185.43608 34.2)
 		(width 1)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "865dece1-5ae7-4d23-b34b-cb8639d642fe")
 	)
 	(segment
@@ -33749,7 +34088,7 @@
 		(end 185.2 34.2)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "b5d8711d-37eb-4c61-86c4-f3a01a33a6cb")
 	)
 	(segment
@@ -33757,7 +34096,7 @@
 		(end 186.25 33.75)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "cf37061a-46f5-4fd3-afaf-16f1b6bad84c")
 	)
 	(segment
@@ -33765,7 +34104,7 @@
 		(end 73.25 74.75)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "cfcf9eac-ddd3-4afd-aa70-44a9dd0f8aee")
 	)
 	(segment
@@ -33773,7 +34112,7 @@
 		(end 185.8 34.2)
 		(width 0.25)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "d9205fd0-e7b0-4321-902f-fa9a06013e75")
 	)
 	(segment
@@ -33781,7 +34120,7 @@
 		(end 183.65 34.2)
 		(width 1)
 		(layer "In1.Cu")
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(uuid "e5d4fcc8-6734-4bed-b2bb-01bef081a51a")
 	)
 	(segment
@@ -70401,7 +70740,7 @@
 		)
 	)
 	(zone
-		(net "/Batt_SW")
+		(net "/PACK1_IN")
 		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 		(uuid "86b3be07-9100-40e0-a9c5-47f6ff4dcc6f")
 		(hatch edge 0.5)
