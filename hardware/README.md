@@ -1,7 +1,7 @@
 # Hardware — cartes BMU 48 V (KiCad 10)
 
 Copies de travail des designs 48 V, issues du repo amont
-[KXKM_Batterie_Parallelator](https://git.saillant.cc/electron/KXKM_Batterie_Parallelator/src/branch/main/hardware/pcb-bmu-v2)
+KXKM_Batterie_Parallelator
 (`hardware/pcb-bmu-v2/`, source de vérité pour l'historique de conception).
 Coûts de fabrication : [`../docs/sourcing/couts-fabrication-cartes.md`](../docs/sourcing/couts-fabrication-cartes.md).
 

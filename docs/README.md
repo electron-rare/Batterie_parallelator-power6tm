@@ -29,6 +29,6 @@ pour la vue d'ensemble.
 ## Projet amont
 
 Les cartes BMU (mère + sous-carte MOSFET 48 V) sont conçues dans
-[KXKM_Batterie_Parallelator](https://git.saillant.cc/electron/KXKM_Batterie_Parallelator)
+KXKM_Batterie_Parallelator
 (`hardware/pcb-bmu-v2/`) — fichiers de fabrication JLCPCB de la sous-carte
 déjà exportés là-bas.

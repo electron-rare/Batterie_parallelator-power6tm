@@ -11,6 +11,6 @@ Aperçu des options :
 
 ## Références amont (repo KXKM_Batterie_Parallelator)
 
-- [`2026-07-05-bmu-48v-13s-variant-design.md`](https://git.saillant.cc/electron/KXKM_Batterie_Parallelator/src/branch/main/docs/superpowers/specs/2026-07-05-bmu-48v-13s-variant-design.md)
+- `2026-07-05-bmu-48v-13s-variant-design.md`
   — note de design de la variante 48 V (fenêtre 39,0–54,6 V, IRF5210,
   clamp VGS, buck LM5164, carte mère BMU-v2-48v).

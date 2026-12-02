@@ -1,7 +1,7 @@
 # Batterie_parallelator-power6tm
 
 Système énergie **48 V (13s)** complémentaire du
-[KXKM_Batterie_Parallelator](https://git.saillant.cc/electron/KXKM_Batterie_Parallelator) :
+KXKM_Batterie_Parallelator :
 onduleur 230 V AC, recharge double source (secteur **ou** photovoltaïque) et
 schémas de branchement des cartes BMU 48 V.
 

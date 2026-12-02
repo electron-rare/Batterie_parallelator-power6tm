@@ -19,5 +19,5 @@ mère : stock INA237 (repli INA238), transfo VPT85BB-01A hors catalogue
 JLC (pose main ou consigne).
 
 Fichiers de fabrication de la sous-carte (gerbers + BOM + CPL) :
-[`hardware/pcb-bmu-v2/BMU_switch_mosfet_48v/jlcpcb/`](https://git.saillant.cc/electron/KXKM_Batterie_Parallelator/src/branch/main/hardware/pcb-bmu-v2/BMU_switch_mosfet_48v/jlcpcb)
+`hardware/pcb-bmu-v2/BMU_switch_mosfet_48v/jlcpcb/`
 dans le repo KXKM_Batterie_Parallelator.
