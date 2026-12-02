@@ -17,7 +17,7 @@
   </style>
 
   <text x="30" y="42" font-size="24" font-weight="bold" fill="#111">power6tm — boîtier électrique 230 V (inversion de source KM1)</text>
-  <text x="30" y="64" class="n">reprise du boîtier existant « boitier elec.qet » — inchangé, seuls les équipements branchés sur les départs changent</text>
+  <text x="30" y="64" class="n">reprise du boîtier 230 V existant — inchangé, seuls les équipements branchés sur les départs changent</text>
 
   <!-- cadre boitier -->
   <rect x="30" y="90" width="800" height="560" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="10 6"/>
@@ -81,8 +81,8 @@
   <text x="920" y="238" class="s">DC ↔ bus 48 V (voir branchement-48v-systeme)</text>
   <text x="920" y="262" class="n">transfert interne : KM1 devient un simple</text>
   <text x="920" y="278" class="n">bypass manuel (inter. 2 positions conservé)</text>
-  <text x="920" y="302" class="n">⚠ limiter l'AC-in à 16 A (VictronConnect) :</text>
-  <text x="920" y="318" class="n">charge 70 A + traversant &gt; C16 sinon (ou passer C20)</text>
+  <text x="920" y="302" class="n">⚠ limiter l'AC-in à 16 A (VictronConnect) ≈ 64 A DC :</text>
+  <text x="920" y="318" class="n">70 A DC ≈ 17–18 A AC + traversant &gt; C16 (ou passer C20)</text>
 
   <path class="ac" d="M170,630 V700 H940 V330" marker-end="url(#arr2)"/>
   <text x="600" y="692" class="lac">230 V chargeur</text>

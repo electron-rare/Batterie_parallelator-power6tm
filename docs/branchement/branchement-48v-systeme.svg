@@ -85,7 +85,7 @@
   <rect x="280" y="620" width="330" height="120" class="box"/>
   <text x="300" y="648" class="t">Tête de bus</text>
   <text x="300" y="670" class="s">ESP32 (BLE/MQTT) + I2C_repeater</text>
-  <text x="300" y="690" class="s">RJ45 isolé : ISO1540 + VPS8505 par carte</text>
+  <text x="300" y="690" class="s">RJ45 chaîné · ISO1540 + VPS8505 par carte</text>
   <text x="300" y="712" class="n">cartes 2..4 (16 packs) · 10 kW : ≥ 8 voies fermées</text>
   <path class="sig" d="M445,590 V620"/>
   <path class="sig" d="M610,680 H700"/>
@@ -105,7 +105,7 @@
     <!-- protection -->
     <rect x="835" y="150" width="140" height="100" class="box"/>
     <text x="848" y="178" class="t" font-size="14">Protection</text>
-    <text x="848" y="198" class="s">Fusible cl. T 300 A</text>
+    <text x="848" y="198" class="s">Fusible cl. T 350 A</text>
     <text x="848" y="216" class="s">Coupe-bat. 400 A</text>
     <text x="848" y="234" class="s">+ précharge 100 Ω</text>
     <path class="dcp" d="M726,180 H835"/>
@@ -139,7 +139,7 @@
     <text x="1050" y="430" class="s">MPPT · profil Li custom :</text>
     <text x="1050" y="448" class="s">absorption 54,6 V · float 54,0 V/off</text>
     <text x="1050" y="466" class="s">pas d'égalisation · cutoff T° basse</text>
-    <text x="1050" y="486" class="n">VE.Direct → passerelle kxkm_Ve.direct</text>
+    <text x="1050" y="486" class="n">VE.Direct → passerelle InfluxDB existante</text>
     <path class="dcp" d="M1030,420 H726"/>
     <path class="dcm" d="M1030,460 H786"/>
     <text x="830" y="412" class="lbl">charge ≤ 70 A</text>
@@ -147,7 +147,7 @@
     <rect x="1030" y="580" width="290" height="120" class="box"/>
     <text x="1050" y="608" class="t">Champ PV — 2 strings 3S</text>
     <text x="1050" y="628" class="s">2 × (3 × 425 W série) ≈ 2,55 kWc</text>
-    <text x="1050" y="646" class="s">Voc froid ≈ 135 V &lt; 150 V ✓ · Vmp ≈ 105 V</text>
+    <text x="1050" y="646" class="s">Voc froid ≈ 128 V &lt; 150 V ✓ · Vmp ≈ 105 V</text>
     <text x="1050" y="666" class="s">Fusible PV 15 A + sectionneur DC 1000 V</text>
     <path class="pv" d="M1140,580 V510" marker-end="url(#arr)"/>
     <path class="pv" d="M1210,580 V510" marker-end="url(#arr)"/>
@@ -158,7 +158,7 @@
   <g>
     <rect x="840" y="640" width="150" height="100" class="box" stroke-dasharray="7 4"/>
     <text x="855" y="668" class="t" font-size="14">NPB-750-48</text>
-    <text x="855" y="688" class="s">54,6 V / 10 A</text>
+    <text x="855" y="688" class="s">54,6 V / 11,3 A max</text>
     <text x="855" y="706" class="n">appoint atelier seulement</text>
     <text x="855" y="722" class="n">(chargeur 70 A des MP-II sinon)</text>
     <path class="dcp" d="M840,670 H726" stroke-dasharray="7 4"/>

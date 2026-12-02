@@ -32,22 +32,22 @@
     <rect x="54" y="280" width="432" height="72" class="blk"/>
     <text x="70" y="304" class="t">PV : SmartSolar 150/70 + 2 strings 3×425 W</text>
     <text x="70" y="324" class="s">2,55 kWc · charge 70 A · Li custom 54,6/54,0 V</text>
-    <text x="70" y="342" class="s">recharge 15 kWh ≈ 1 journée solaire</text>
+    <text x="70" y="342" class="s">≈ 8–11 kWh/j : ~2/3 du banc par jour</text>
 
     <rect x="54" y="368" width="432" height="88" class="blk"/>
     <text x="70" y="392" class="t">BMU : 4 cartes mères + 16 sous-cartes 48 V</text>
-    <text x="70" y="412" class="s">16 voies · pics : ~34 A/voie crête, ~10 A continus ✓</text>
-    <text x="70" y="430" class="s">chaînage RJ45 isolé, tête de bus ESP32</text>
+    <text x="70" y="412" class="s">16 voies · pics 10 kW : ~17 A/voie crête, ~5 A continus ✓</text>
+    <text x="70" y="430" class="s">chaînage RJ45, tête de bus ESP32</text>
     <text x="70" y="448" class="n">fabrication ≈ 355 € (run 5 mères + 20 sous)</text>
 
     <rect x="54" y="472" width="432" height="72" class="blk"/>
     <text x="70" y="496" class="t">Bus DC 275 A crête</text>
-    <text x="70" y="516" class="s">fusible classe T 300 A · coupe-batterie 400 A</text>
+    <text x="70" y="516" class="s">fusible classe T 350 A · coupe-batterie 400 A</text>
     <text x="70" y="534" class="s">70 mm² · barres cuivre · précharge 100 Ω</text>
 
     <rect x="54" y="560" width="432" height="60" class="blk"/>
     <text x="70" y="584" class="t">Supervision</text>
-    <text x="70" y="604" class="s">Cerbo GX (VE.Bus ×2 + VE.Direct) ou kxkm_Ve.direct</text>
+    <text x="70" y="604" class="s">Cerbo GX (VE.Bus ×2 + VE.Direct) ou passerelle InfluxDB</text>
 
     <rect x="54" y="640" width="432" height="72" class="blk"/>
     <text x="70" y="664" class="t">Usage</text>
@@ -55,7 +55,7 @@
     <text x="70" y="700" class="s">jusqu'à 16 packs (15 kWh et +)</text>
 
     <rect x="54" y="730" width="432" height="52" fill="#0d47a1"/>
-    <text x="70" y="762" class="b" style="fill:#fff">Budget ≈ 3 800 € hors packs</text>
+    <text x="70" y="762" class="b" style="fill:#fff">Budget ≈ 2 940 € hors packs</text>
   </g>
 
   <!-- ===== Colonne B ===== -->
@@ -83,13 +83,13 @@
     <text x="580" y="448" class="n">fabrication ≈ 285 € (run 5+5, mères en rab pour A)</text>
 
     <rect x="564" y="472" width="432" height="72" class="blk"/>
-    <text x="580" y="496" class="t">Bus DC 140 A crête</text>
-    <text x="580" y="516" class="s">fusible MEGA 125 A · coupe-batterie 300 A</text>
+    <text x="580" y="496" class="t">Bus DC 140–152 A crête</text>
+    <text x="580" y="516" class="s">fusible MEGA 150 A · coupe-batterie 300 A</text>
     <text x="580" y="534" class="s">35 mm² · précharge 100 Ω</text>
 
     <rect x="564" y="560" width="432" height="60" class="blk"/>
     <text x="580" y="584" class="t">Supervision</text>
-    <text x="580" y="604" class="s">VictronConnect BT + passerelle kxkm_Ve.direct</text>
+    <text x="580" y="604" class="s">VictronConnect BT + passerelle InfluxDB</text>
 
     <rect x="564" y="640" width="432" height="72" class="blk"/>
     <text x="580" y="664" class="t">Usage</text>
@@ -97,7 +97,7 @@
     <text x="580" y="700" class="s">(back-feed BMS, profils charge, précharge)</text>
 
     <rect x="564" y="730" width="432" height="52" fill="#2e7d32"/>
-    <text x="580" y="762" class="b" style="fill:#fff">Budget ≈ 2 030 € hors packs</text>
+    <text x="580" y="762" class="b" style="fill:#fff">Budget ≈ 1 630 € hors packs</text>
   </g>
 
   <!-- ===== Colonne C ===== -->
@@ -126,7 +126,7 @@
 
     <rect x="1074" y="472" width="432" height="72" class="blk"/>
     <text x="1090" y="496" class="t">Bus DC</text>
-    <text x="1090" y="516" class="s">comme option B (fusible 125 A, 35 mm²)</text>
+    <text x="1090" y="516" class="s">comme option B (fusible 150 A, 35 mm²)</text>
     <text x="1090" y="534" class="s">précharge 100 Ω obligatoire</text>
 
     <rect x="1074" y="560" width="432" height="60" class="blkw"/>

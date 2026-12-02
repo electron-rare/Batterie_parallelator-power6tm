@@ -1,5 +1,7 @@
 # power6tm — documentation
 
+> ⚠ **Projet en développement — cartes non fabricables en l'état**, voir l'[audit](audit/2026-12-02-audit.md).
+
 Système énergie 48 V (13s) : bancs 4–15 kWh, pics 10 kW sur le 230 V,
 recharge secteur ou photovoltaïque. Voir le [README racine](../README.md)
 pour la vue d'ensemble.
@@ -11,6 +13,8 @@ pour la vue d'ensemble.
 | [`specs/`](specs/) | Notes de conception : architecture générale, détail des 3 options de configuration |
 | [`sourcing/`](sourcing/) | Prix et approvisionnement : matériel énergie (EU vs AliExpress), coûts de fabrication des cartes BMU |
 | [`branchement/`](branchement/) | Schémas de branchement (SVG) : système DC 48 V, boîtier AC, comparatif des options |
+| [`guides/`](guides/) | Guide d'adressage et de câblage des cartes BMU, plan des ponts de soudure |
+| [`audit/`](audit/) | Audit du 2026-12-02 : défauts bloquants des cartes, erreurs de doc corrigées |
 
 ## Lecture rapide
 
@@ -28,7 +32,7 @@ pour la vue d'ensemble.
 
 ## Projet amont
 
-Les cartes BMU (mère + sous-carte MOSFET 48 V) sont conçues dans
-KXKM_Batterie_Parallelator
-(`hardware/pcb-bmu-v2/`) — fichiers de fabrication JLCPCB de la sous-carte
-déjà exportés là-bas.
+Les cartes BMU (mère + sous-carte MOSFET 48 V) et le firmware sont dans le
+dépôt public
+[KXKM_Batterie_Parallelator](https://github.com/KomplexKapharnaum/KXKM_Batterie_Parallelator)
+(`hardware/pcb-bmu-v2/`, GPL-3).

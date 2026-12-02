@@ -9,15 +9,22 @@
 
 | | Option A (15 kWh/10 kW) | Option B (4 kWh) | Option C (tournée) |
 |---|---|---|---|
-| Énergie (Victron/PV…) | ≈ 3 380 € | ≈ 1 740 € | ≈ 1 100–1 400 € |
+| Énergie (Victron/PV…) | ≈ 2 580 € | ≈ 1 340 € | ≈ 1 100–1 400 € |
 | Cartes BMU (fab) | ≈ 355 € | ≈ 285 € | ≈ 285 € |
-| **Total hors packs** | **≈ 3 800 €** | **≈ 2 030 €** | **≈ 1 400–1 700 €** |
+| **Total hors packs** | **≈ 2 940 €** | **≈ 1 630 €** | **≈ 1 400–1 700 €** |
+
+MultiPlus-II 48/3000 : ≈ 560–640 € TTC l'unité (constaté fin 2026).
 
 Composant le plus cher de la sous-carte : IRF5210 (LCSC C2622) à **0,46 $**
-— les 8 FET d'une voie coûtent moins de 4 $. Points de vigilance carte
-mère : stock INA237 (repli INA238), transfo VPT85BB-01A hors catalogue
-JLC (pose main ou consigne).
+— les 8 FET d'une voie coûtent moins de 4 $. ⚠ Aux petites quantités, les
+prix IRF5210 et INA237 sont sous-estimés de **+25 à 40 %**. Points de
+vigilance carte mère : stock INA237 (repli INA238), transfo VPT85BB-01A
+(fabricant VPSC, listé chez JLCPCB/LCSC sous C2875071 : stock et
+assemblage à vérifier au devis).
 
-Fichiers de fabrication de la sous-carte (gerbers + BOM + CPL) :
-`hardware/pcb-bmu-v2/BMU_switch_mosfet_48v/jlcpcb/`
-dans le repo KXKM_Batterie_Parallelator.
+⚠ Les chiffrages portent sur des cartes **non fabricables en l'état**
+(voir l'[audit](../audit/2026-12-02-audit.md)) ; la carte mère est à 4
+couches, pas 2.
+
+Les dossiers `jlcpcb/` du dépôt ne sont **pas prêts pour commande**
+(gerbers In1/In2 de la carte mère absents, BOM désynchronisée du PCB).
