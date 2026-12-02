@@ -4550,7 +4550,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "Manual_ON"
 			(at 22.225 30.48 0)
 			(effects
 				(font
