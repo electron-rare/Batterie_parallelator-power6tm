@@ -48,3 +48,23 @@ Bancs de **4 à 15 kWh** en packs 13s Li-ion génériques à BMS intégré
 Proposition d'architecture — matériel à valider à l'achat, puis banc :
 charge parallèle multi-packs (back-feed BMS), profil MPPT 54,6 V réel,
 inrush onduleur → précharge définitive.
+
+## Licences
+
+- **Matériel** (`hardware/` : schémas, PCB, fichiers de fabrication) :
+  [CERN-OHL-S-2.0](hardware/LICENSE) (SPDX : `CERN-OHL-S-2.0`).
+- **Documentation** (`docs/`, `README.md`, schémas et images) :
+  [CC-BY-SA-4.0](LICENSE) (SPDX : `CC-BY-SA-4.0`).
+- **Code** : aucun à ce jour. Tout firmware ou script ajouté sera sous
+  `GPL-3.0-or-later`.
+
+Le dépôt amont `KXKM_Batterie_Parallelator` reste sous GPL-3.0.
+
+## Avertissement sécurité
+
+Un système 48 V à batteries lithium (13s, courants élevés) peut provoquer
+des brûlures, un incendie ou une électrocution. Ces documents et fichiers
+sont fournis **sans aucune garantie**, comme le précisent les licences.
+Leur mise en œuvre est réservée à des personnes qualifiées, sous leur
+seule responsabilité ; valider chaque étape au banc avant toute mise en
+service.
