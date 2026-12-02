@@ -35,9 +35,9 @@ sous-carte MOSFET. Chaînage RJ45, ISO1540 + VPS8505/VPT85BB pour la logique
 locale, **buck 100 V LM5164** (48 V → 5 V) intégré au schéma racine et
 routé dans le coin alim (remplace le MCP16331, Vin max 50 V).
 
-Défauts connus (audit) : le PCB n'est pas synchronisé avec le schéma
-(A2), les gerbers des couches In1/In2 manquent (A1), SDA/SCL sont croisés
-au schéma entre J1 et J2 (A3).
+Schéma aligné sur le PCB de production (J1 = barrette 4 points sur le bus
+local, RJ45 J2/J4 en parallèle, pas de TCA9517) ; gerbers 4 couches
+(In1/In2) régénérés. Points encore ouverts : voir l'[audit](../docs/audit/2026-12-02-audit.md).
 
 **J3 est un cavalier « Manual ON »**, pas une alimentation : fermé, il force
 la fermeture des 4 voies et désactive tout contrôle par le firmware

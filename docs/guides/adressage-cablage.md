@@ -1,8 +1,8 @@
 # Guide d'adressage (ponts de soudure) et de câblage des cartes BMU
 
 > ⚠ **Projet en développement — ne pas fabriquer.** Ce guide décrit le
-> schéma KiCad ; le PCB actuel en diffère sur plusieurs points (voir §5 et
-> l'[audit](../audit/2026-12-02-audit.md)).
+> schéma KiCad, aligné sur le PCB de production (décembre 2026) ; voir
+> l'[audit](../audit/2026-12-02-audit.md) pour les points ouverts.
 
 **Cartes concernées** : BMU v2 (24 V) et BMU-v2-48v — l'adressage et la
 connectique sont identiques. Connectivité extraite de la netlist KiCad
@@ -111,43 +111,43 @@ bus +BATT → bornier J11`.
 | Bus − | **J12** (bornier) | départ vers barre bus − |
 | **J3 — « Manual ON »** | **J3** | cavalier de forçage, **pas une alimentation** (voir l'avertissement ci-dessous) |
 | Sous-carte MOSFET | **H15+H19** (v1), **H16+H20** (v2), **H17+H21** (v3), **H18+H22** (v4) | 2 embases IDC 10 pts par voie (courant réparti sur 10 broches) |
-| Commande sous-carte | **H23 / H24 / H25 / H26** | header 3 pts : +3,3 V · CMD · GND — voir « Sens d'enfichage » |
-| RJ45 **J1** (schéma) | amont | vers la tête de bus (I2C_repeater + ESP32) ou la carte précédente — bus tamponné TCA9517 |
-| RJ45 **J2** (schéma) | aval | vers la carte suivante |
+| Commande sous-carte | **H23 / H24 / H25 / H26** | header 3 pts : +3,3 V · CMD · GND — voir « Sous-carte » ci-dessous |
+| RJ45 **J2** / **J4** | chaîne | deux RJ45 câblés en parallèle (mêmes broches) : l'un vers la tête de bus ou la carte précédente, l'autre vers la carte suivante |
+| Barrette **J1** (4 pts) | bus local | +3,3 V · SCL · SDA · GND, côté logique locale (après l'ISO1540) : accès de mise au point |
 
-> ⚠ **Écart PCB / schéma (J1, J2).** Le schéma décrit J1 et J2 en RJ45. Sur
-> le **PCB actuel**, J1 est une barrette 4 points et les RJ45 sont **J2 et
-> J4** ; le TCA9517 n'y figure pas. De plus, le schéma croise SDA et SCL
-> entre J1 (broche 3 = SDA) et J2 (broche 3 = SCL) : avec un câble droit,
-> une carte sur deux aurait son bus inversé. Ce croisement est **en cours
-> de correction** au schéma ; ne câbler aucune chaîne tant que le PCB n'est
-> pas resynchronisé.
+Brochage RJ45 (J2 = J4) : 1, 2 = GND1 · 3 = SCL1 · 4 = SDA1 · 5 à 8 =
+VCC (alimentation de la chaîne) · blindage 13, 14 = GND1. LED de J2 :
+verte par R2 (220 Ω) sur VCC, jaune par R3 (220 Ω) sur +3,3 V. Il n'y a
+pas de tampon I2C (TCA9517) sur la carte : les deux RJ45 sont un même
+segment de bus.
 
 > ⛔ **J3 = « Manual ON » : hors procédure de mise en service.** J3 amène
 > +BATT au buck LM5164, puis le signal `/MANUAL_SW` vers un OU à diodes sur
 > la commande des 4 voies. J3 fermé : **les 4 voies se ferment et le
 > firmware ne peut plus en ouvrir aucune**, même sur surintensité. Ne jamais
-> le fermer en service. Au PCB actuel, J3.1 est de plus relié à l'entrée du
-> pack 1.
+> le fermer en service. J3.1 est relié à l'**entrée du pack 1** (net
+> `PACK1_IN`, broche 1 de H5), pas au bus +BATT : J3 alimente donc le buck
+> depuis le pack 1.
 
-**Sens d'enfichage de la sous-carte.** H23–H26 (3 points : +3,3 V, CMD,
-GND) s'accouplent à U1 de la sous-carte (2 points). L'accouplement n'est
-pas détrompé : décalé d'une broche, CMD se retrouve sur +3,3 V et la voie
-reste fermée en permanence. Repérer et respecter le sens avant d'enficher.
+**Sous-carte.** Le détrompage vient des deux embases IDC 10 points
+(H15–H22) de chaque voie. H23–H26 (3 points : +3,3 V, CMD, GND) servent
+une option, par exemple une commande de relais à la place des MOSFET ;
+la sous-carte MOSFET n'utilise que deux de ces points.
 
 **Fixation de la sous-carte.** Utiliser des **vis nylon** : les pastilles de
 drain de Q5 et Q7 sont à 0,13 et 0,15 mm des trous de fixation ; une vis
 métallique toucherait `/Drain` (au potentiel de la batterie voie fermée).
 
 **Alimentation de la logique.** Elle vient de la tête de bus : le net VCC
-arrive par les broches 5 à 8 des RJ45 (J1, J2 au schéma). Il alimente le
-côté chaîne (TCA9517, ISO1540 côté 1) et, par le convertisseur isolé
+arrive par les broches 5 à 8 des RJ45 J2/J4. Il alimente le côté chaîne
+(ISO1540 côté 1) et, par le convertisseur isolé
 VPS8505 + TR1 puis D5/D9, le rail local « +3,3 V » (INA237, TCA9535). Ce
 rail n'est pas régulé : sa tension réelle n'est pas établie (voir
 l'[audit](../audit/2026-12-02-audit.md)).
 
-**Isolation et masse.** J1, J2 et le TCA9517 sont du côté « chaîne » ;
-l'ISO1540 sépare la chaîne de la logique locale de la carte. La masse de
+**Isolation et masse.** J2 et J4 sont du côté « chaîne » (masse GND1) ;
+l'ISO1540 sépare la chaîne de la logique locale de la carte, où se
+trouve J1. La masse de
 la carte est le **bus −** (retour commun des packs), pas le potentiel de
 son pack.
 
@@ -155,12 +155,12 @@ son pack.
 (résistance 100 Ω/25 W shuntée par le sectionneur, voir
 [l'architecture](../specs/2026-07-07-power6tm-architecture.md)).
 
-Chaînage système (selon le schéma) : `tête de bus → J1(carte 1) ;
-J2(carte 1) → J1(carte 2) ; J2(carte 2) → J1(carte 3) ; J2(carte 3) →
-J1(carte 4)`. Câbles RJ45 droits blindés.
+Chaînage système : `tête de bus → J2(carte 1) ; J4(carte 1) → J2(carte 2) ;
+J4(carte 2) → J2(carte 3) ; J4(carte 3) → J2(carte 4)`. J2 et J4 étant en
+parallèle, le sens est indifférent. Câbles RJ45 droits blindés.
 
 Ordre de mise en service : 1) ponts + vérif ohmmètre, 2) sous-cartes
-enfichées (vis nylon, bon sens), 3) RJ45 chaînés, 4) alimentation de la
+enfichées (vis nylon), 3) RJ45 chaînés, 4) alimentation de la
 logique par la tête de bus (packs débranchés) + scan I2C, 5) raccordement des packs un par un, voies
 ouvertes, 6) fermeture des voies par le firmware, avec la précharge
 externe si un onduleur est raccordé.
@@ -172,7 +172,7 @@ La tête de bus moderne est une **ESP32-S3-BOX-3** (firmware `firmware-idf` :
 
 | Signal | Broche Box-3 | Vers |
 |---|---|---|
-| I2C SDA (bus principal, 100 kHz) | **GPIO 41** (dock) | carte I2C_repeater → RJ45 → **J1 carte 1** |
+| I2C SDA (bus principal, 100 kHz) | **GPIO 41** (dock) | carte I2C_repeater → RJ45 → **J2 ou J4 carte 1** |
 | I2C SCL | **GPIO 40** (dock) | idem |
 | GND | dock | commun avec la tête de chaîne |
 | Alim Box | USB-C 5 V | alim USB dédiée (aucun connecteur 5 V sur la carte) |

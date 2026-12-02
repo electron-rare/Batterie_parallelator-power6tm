@@ -46,27 +46,26 @@ Hypothèses : setup + pochoir ≈ 15 $/commande, ~4 références « Extended »
 
 ## 2. Carte mère BMU-v2-48v
 
-170 × 100 mm · **4 couches** · 86 placements SMT + connectique TH
+170 × 100 mm · **4 couches** · 91 lignes au CPL (CMS + RJ45 et borniers) + connectique TH
 (2× RJ45, 8× embases IDC 10P femelles, borniers, headers).
 
-### Composants principaux (par carte, BOM KiCad réelle — 40 lignes groupées)
+### Composants principaux (par carte, BOM KiCad réelle — 41 lignes groupées)
 
 | Réf. | Composant | Qté | PU $ est. | Total $ | Note |
 |---|---|---|---|---|---|
 | U1–U3, U7 | INA237AIDGSR (VSSOP-10) | 4 | 1,20 | 4,80 | Cat. JLC C2864837 — stock à vérifier |
 | R1, R8, R46, R47 | Shunt HOVB4026 2 mΩ 5 W 1 % | 4 | 1,20 | 4,80 | |
-| U5 | ISO1540DR (isolateur I2C) | 1 | 1,40 | 1,40 | |
-| U4 | TCA9517ADGK (buffer I2C) | 1 | 0,60 | 0,60 | |
+| U8 | ISO1540DR (isolateur I2C) | 1 | 1,40 | 1,40 | |
 | U6 | TCA9535PWR (GPIO expander) | 1 | 0,90 | 0,90 | |
 | U9 | LM5164DDAR (buck 100 V) | 1 | 2,20 | 2,20 | |
-| U8 + TR1 | Driver VPS8505 + transfo VPT85BB-01A | 1+1 | 1,8 + 5,0 | 6,80 | ⚠ transfo VPSC, listé chez JLCPCB/LCSC (C2875071) : vérifier stock et assemblage au devis |
-| L1 | 100 µH 1,2 A (12×12) | 1 | 0,50 | 0,50 | |
+| U4 + TR1 | Driver VPS8505 + transfo VPT85BB-01A | 1+1 | 1,8 + 5,0 | 6,80 | ⚠ transfo VPSC, listé chez JLCPCB/LCSC (C2875071) : vérifier stock et assemblage au devis |
+| L1 | 100 µH 1,2 A (10,4×10,4) | 1 | 0,50 | 0,50 | |
 | D5, D9 | Diodes SMA 100 V | 2 | 0,04 | 0,08 | |
-| J1, J2 | RJ45 blindées (RC01061) | 2 | 0,40 | 0,80 | TH |
+| J2, J4 | RJ45 blindées (RC02535) | 2 | 0,40 | 0,80 | TH |
 | H15–H22 | Embases IDC 10P femelles | 8 | 0,20 | 1,60 | TH — réceptacles des sous-cartes |
 | J11, J12 + divers | Borniers à vis + headers + jumpers | — | — | 1,50 | TH |
 | — | MLCC, résistances, LED, 1N4148W, elco | ~60 | — | 1,70 | |
-| **Total composants** | | | | **≈ 28 $** | dont ≈ 4 $ de TH |
+| **Total composants** | | | | **≈ 27 $** | dont ≈ 4 $ de TH |
 
 ### Coût par quantité
 

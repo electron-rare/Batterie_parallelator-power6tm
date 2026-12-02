@@ -179,8 +179,8 @@ Deux schémas dans `docs/branchement/` :
    INA237 + commutation back-to-back, ≥ 2 cartes pour les pics 10 kW) →
    bus 48 V commun (barres cuivre) → sectionneur + fusible classe T 350 A
    + précharge → onduleurs 2× MultiPlus-II 48/3000 → 230 V AC. Le MPPT PV
-   injecte sur le même bus. Chaînage RJ45 entre cartes (TCA9517 côté
-   chaîne, ISO1540 + VPS8505 vers la logique locale), tête de bus
+   injecte sur le même bus. Chaînage RJ45 entre cartes (J2/J4 en
+   parallèle côté chaîne, ISO1540 + VPS8505 vers la logique locale), tête de bus
    I2C_repeater + ESP32.
 2. **`branchement-ac-boitier.svg`** — côté AC : reprise du boîtier existant :
    PowerCon TRUE ONE entrée 230 V → inter. diff.
