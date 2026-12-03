@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
-%TF.CreationDate,2026-12-03T06:08:12+01:00*%
+%TF.CreationDate,2026-12-03T06:15:55+01:00*%
 %TF.ProjectId,BMU_switch_mosfet_48v,424d555f-7377-4697-9463-685f6d6f7366,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Top*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-03 06:08:12*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-03 06:15:55*
 %MOMM*%
 %LPD*%
 G01*

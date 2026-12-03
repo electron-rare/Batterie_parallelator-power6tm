@@ -6970,7 +6970,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C72043"
+		(property "LCSC Part" "C12624"
 			(at 120.65 127 0)
 			(effects
 				(font
@@ -7119,7 +7119,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C72043"
+		(property "LCSC Part" "C12624"
 			(at 133.35 132.08 0)
 			(effects
 				(font
@@ -10287,7 +10287,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C72043"
+		(property "LCSC Part" "C12624"
 			(at 144.78 137.16 0)
 			(effects
 				(font
@@ -10701,7 +10701,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C72043"
+		(property "LCSC Part" "C12624"
 			(at 109.22 121.92 0)
 			(effects
 				(font
