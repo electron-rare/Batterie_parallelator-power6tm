@@ -43,14 +43,15 @@ local, RJ45 J2/J4 en parallèle, pas de TCA9517) ; gerbers 4 couches
 la fermeture des 4 voies et désactive tout contrôle par le firmware
 (même sur surintensité). Voir [le guide de câblage](../docs/guides/adressage-cablage.md).
 
-| Cellule buck LM5164 | Coin buck routé (3D) |
+| Cellule buck LM5163/LM5164 | Coin buck routé (3D) |
 |---|---|
 | ![Cellule buck 100 V](img/power-48v.jpg) | ![Coin buck carte mère](img/mb48-corner.jpg) |
 
 ## Rendus 3D
 
-Rendus du PCB tel qu'il est dessiné, donc **désynchronisé du schéma** (A2) :
-un rendu n'est pas une preuve d'assemblage.
+Rendus de la release « v0.1-audit », faits **avant** l'alignement du
+schéma, des fentes et des plots RJ45 : à refaire pour la v0.2. Un rendu
+n'est pas une preuve d'assemblage.
 
 Carte mère `BMU-v2-48v` :
 

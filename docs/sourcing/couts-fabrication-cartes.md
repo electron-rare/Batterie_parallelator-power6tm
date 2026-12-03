@@ -6,12 +6,11 @@ assemblage SMT économique. Le devis en ligne JLCPCB fait foi.
 
 > ⚠ **Ne pas commander sur ces fichiers.** Les deux cartes ne sont pas
 > fabricables en l'état (voir l'[audit](../audit/2026-12-02-audit.md)). La
-> carte mère est à **4 couches** : le barème 2 couches ci-dessous la
-> sous-estime et les gerbers In1/In2 manquent. Le BOM JLCPCB de la carte
-> mère ne correspond pas au PCB (U4, U8, U5 : défaut A2 de l'audit) ; ses
-> 32 lignes dont 20 avec LCSC et son CPL de 86 placements sont à refaire.
-> Les prix IRF5210 et INA237 sont sous-estimés de **+25 à 40 %** aux
-> petites quantités.
+> carte mère est à **4 couches** : le barème 2 couches de la section 1 ne
+> s'applique qu'à la sous-carte. Le BOM de la carte mère (41 lignes, toutes
+> avec une référence LCSC) et son CPL (91 placements) ont été refaits sur
+> la branche `fix/schematic-audit`. Les prix IRF5210 et INA237 sont
+> sous-estimés de **+25 à 40 %** aux petites quantités.
 
 ## 1. Sous-carte MOSFET 48 V (`BMU_switch_mosfet_48v`)
 
@@ -86,10 +85,10 @@ IDC + borniers, ~45 min/carte) ou +4 $/carte en assemblage TH JLC.
 - **VPT85BB-01A** (transfo d'isolation) : fabricant VPSC, listé chez
   JLCPCB/LCSC (C2875071) ; vérifier le stock et le mode d'assemblage au
   devis.
-- BOM/CPL de la carte mère : 12 réfs sans LCSC à matcher au devis (LM5164,
-  TCA9535, L1, R précision, gros condensateurs), cf.
-  `hardware/BMU-v2-48v/jlcpcb/assembly/` — et refaire le BOM une fois le
-  PCB resynchronisé avec le schéma (audit, A2).
+- BOM/CPL de la carte mère : complets (`hardware/BMU-v2-48v/jlcpcb/assembly/`).
+  J1, J3 et les embases H15–H26 sont au BOM mais hors CPL (attribut
+  « exclure des fichiers de placement ») : à souder à la main, ou à
+  ajouter au CPL si l'on commande l'assemblage traversant.
 
 ## 3. Besoin en cartes par option système
 

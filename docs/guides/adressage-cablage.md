@@ -122,8 +122,8 @@ pas de tampon I2C (TCA9517) sur la carte : les deux RJ45 sont un même
 segment de bus.
 
 > ⛔ **J3 = « Manual ON » : hors procédure de mise en service.** J3 amène
-> +BATT au buck LM5164, puis le signal `/MANUAL_SW` vers un OU à diodes sur
-> la commande des 4 voies. J3 fermé : **les 4 voies se ferment et le
+> la tension du pack 1 au buck U9 (LM5163, ex-LM5164), puis le signal
+> `/MANUAL_SW` vers un OU à diodes sur la commande des 4 voies. J3 fermé : **les 4 voies se ferment et le
 > firmware ne peut plus en ouvrir aucune**, même sur surintensité. Ne jamais
 > le fermer en service. J3.1 est relié à l'**entrée du pack 1** (net
 > `PACK1_IN`, broche 1 de H5), pas au bus +BATT : J3 alimente donc le buck
