@@ -6480,7 +6480,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1A/100V"
+		(property "Value" "SS110"
 			(at 237.49 33.02 90)
 			(effects
 				(font
@@ -7068,7 +7068,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1A/100V"
+		(property "Value" "SS110"
 			(at 237.49 43.18 90)
 			(effects
 				(font
