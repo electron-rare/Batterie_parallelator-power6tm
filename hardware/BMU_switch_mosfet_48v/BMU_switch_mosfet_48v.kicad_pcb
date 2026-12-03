@@ -131,7 +131,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "Diode_SMD:D_SOD-123"
 		(layer "F.Cu")
 		(uuid "0ea98662-155e-4ee0-93e8-4780f3cd7422")
 		(at 160 128.8 90)
@@ -172,7 +172,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "clamp VGS -12V"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -185,6 +185,9 @@
 				)
 			)
 		)
+		(path "/9de4115e-662b-4dc6-96f2-d01c807650ff")
+		(sheetname "Racine")
+		(sheetfile "BMU_switch_mosfet_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -458,7 +461,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -835,7 +838,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1176,7 +1179,7 @@
 		(at 144.25 103.25)
 		(descr "Mounting Hole 2.7mm, no annular, M2.5")
 		(tags "mounting hole 2.7mm no annular m2.5")
-		(property "Reference" "H1"
+		(property "Reference" "H3"
 			(at 0 -3.7 0)
 			(layer "F.SilkS")
 			(uuid "e1c88855-5be1-4562-afac-e28adc5ac28a")
@@ -1225,7 +1228,7 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/4f44abef-380e-4630-a1d4-24f61009fe88")
+		(path "/47bc9c16-8afa-4616-ba50-fdd0b51f0118")
 		(sheetname "Racine")
 		(sheetfile "BMU_switch_mosfet_48v.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -1323,7 +1326,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1496,7 +1499,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C150094"
+		(property "LCSC Part" "C8515"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1689,7 +1692,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "serie grille - limite courant zener"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1712,6 +1715,9 @@
 				)
 			)
 		)
+		(path "/4ed30421-9b03-469f-bab5-76847fe70c7a")
+		(sheetname "Racine")
+		(sheetfile "BMU_switch_mosfet_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2050,7 +2056,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2234,7 +2240,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C150094"
+		(property "LCSC Part" "C8515"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2629,7 +2635,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2801,7 +2807,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2933,7 +2939,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "Diode_SMD:D_SOD-123"
 		(layer "F.Cu")
 		(uuid "bdf6e4bd-44b4-4f00-a224-11040ccdafc1")
 		(at 128.8 127.86 -90)
@@ -2974,7 +2980,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "clamp VGS -12V"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2987,6 +2993,9 @@
 				)
 			)
 		)
+		(path "/0e701818-fa45-405f-9954-f63059b52b06")
+		(sheetname "Racine")
+		(sheetfile "BMU_switch_mosfet_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3464,7 +3473,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "serie grille - limite courant zener"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3487,6 +3496,9 @@
 				)
 			)
 		)
+		(path "/289815ec-298e-4386-9572-1fc447c36710")
+		(sheetname "Racine")
+		(sheetfile "BMU_switch_mosfet_48v.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3573,7 +3585,7 @@
 		(at 158.106752 137.02481)
 		(descr "Mounting Hole 2.7mm, no annular, M2.5")
 		(tags "mounting hole 2.7mm no annular m2.5")
-		(property "Reference" "H2"
+		(property "Reference" "H4"
 			(at 0 -3.7 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3623,7 +3635,7 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/fc330118-f82a-4873-988e-83ffe143bed4")
+		(path "/552e8876-9da5-45b8-87b4-e4c22031d4dc")
 		(sheetname "Racine")
 		(sheetfile "BMU_switch_mosfet_48v.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -3721,7 +3733,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4107,7 +4119,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4299,7 +4311,7 @@
 		(path "/fb59d007-15aa-46ae-ae71-00f589fc58b6")
 		(sheetname "Racine")
 		(sheetfile "BMU_switch_mosfet_48v.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.54 -1.27)

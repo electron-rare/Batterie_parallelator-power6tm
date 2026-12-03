@@ -263,7 +263,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC Part" "C150094"
+			(property "LCSC Part" "C8515"
 				(at 0 -17.78 0)
 				(effects
 					(font
@@ -541,7 +541,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC Part" "C2620"
+			(property "LCSC Part" "C2622"
 				(at 0 -17.78 0)
 				(effects
 					(font
@@ -2357,7 +2357,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 134.62 64.77 0)
 			(effects
 				(font
@@ -2475,7 +2475,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 68.58 115.57 0)
 			(effects
 				(font
@@ -2673,7 +2673,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 134.62 93.98 0)
 			(effects
 				(font
@@ -2755,7 +2755,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C150094"
+		(property "LCSC Part" "C8515"
 			(at 114.3 125.73 0)
 			(effects
 				(font
@@ -2837,7 +2837,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 74.93 64.77 0)
 			(effects
 				(font
@@ -2923,6 +2923,70 @@
 			(project ""
 				(path "/40c3f397-d07f-488b-b615-517efc4a5c8c"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 29.21 190.5 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47bc9c16-8afa-4616-ba50-fdd0b51f0118")
+		(property "Reference" "H3"
+			(at 31.75 189.2299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 31.75 191.7699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 29.21 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 29.21 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 29.21 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/40c3f397-d07f-488b-b615-517efc4a5c8c"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -3049,7 +3113,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 134.62 78.74 0)
 			(effects
 				(font
@@ -3101,7 +3165,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 77.47 95.25 0)
 			(effects
 				(font
@@ -3198,7 +3262,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C150094"
+		(property "LCSC Part" "C8515"
 			(at 85.09 125.73 0)
 			(effects
 				(font
@@ -3250,7 +3314,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 77.47 107.95 0)
 			(effects
 				(font
@@ -3347,7 +3411,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 74.93 93.98 0)
 			(effects
 				(font
@@ -3399,7 +3463,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 106.68 107.95 0)
 			(effects
 				(font
@@ -3562,7 +3626,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 134.62 48.26 0)
 			(effects
 				(font
@@ -3715,7 +3779,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 130.81 95.25 0)
 			(effects
 				(font
@@ -3812,7 +3876,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 74.93 48.26 0)
 			(effects
 				(font
@@ -3894,7 +3958,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2620"
+		(property "LCSC Part" "C2622"
 			(at 74.93 78.74 0)
 			(effects
 				(font
@@ -4057,6 +4121,70 @@
 			(project "BMU_switch_mosfet"
 				(path "/40c3f397-d07f-488b-b615-517efc4a5c8c"
 					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 48.26 190.5 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "552e8876-9da5-45b8-87b4-e4c22031d4dc")
+		(property "Reference" "H4"
+			(at 50.8 189.2299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 50.8 191.7699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 48.26 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 48.26 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 48.26 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "BMU_switch_mosfet"
+				(path "/40c3f397-d07f-488b-b615-517efc4a5c8c"
+					(reference "H4")
 					(unit 1)
 				)
 			)
