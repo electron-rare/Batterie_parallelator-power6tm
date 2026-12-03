@@ -7,9 +7,9 @@ assemblage SMT économique. Le devis en ligne JLCPCB fait foi.
 > ⚠ **Ne pas commander sur ces fichiers.** Les deux cartes ne sont pas
 > fabricables en l'état (voir l'[audit](../audit/2026-12-02-audit.md)). La
 > carte mère est à **4 couches** : le barème 2 couches de la section 1 ne
-> s'applique qu'à la sous-carte. Le BOM de la carte mère (41 lignes, toutes
-> avec une référence LCSC) et son CPL (91 placements) ont été refaits sur
-> la branche `fix/schematic-audit`. Les prix IRF5210 et INA237 sont
+> s'applique qu'à la sous-carte. Le BOM de la carte mère (37 lignes JLCPCB, toutes
+> avec une référence LCSC, hors traversants soudés à la main) et son CPL
+> (91 placements) ont été refaits sur la branche `fix/schematic-audit`. Les prix IRF5210 et INA237 sont
 > sous-estimés de **+25 à 40 %** aux petites quantités.
 
 ## 1. Sous-carte MOSFET 48 V (`BMU_switch_mosfet_48v`)
@@ -104,6 +104,56 @@ passer de B à A ne coûte que le run de sous-cartes supplémentaires (+12, ou +
 La fabrication des cartes pèse **≈ 12 %** du budget système (≈ 355 € sur ≈ 2 940 €, option A) : l'essentiel
 reste l'électronique de puissance Victron et les panneaux (voir
 `comparatif-materiel.md` §6).
+
+## 4. Dossier de devis JLCPCB (préparé, pas commandé)
+
+Paramètres relevés dans les fichiers KiCad (branche `fix/schematic-audit`).
+À saisir dans le devis en ligne ; le devis fait foi.
+
+| Paramètre | Carte mère `BMU-v2-48v` | Sous-carte `BMU_switch_mosfet_48v` |
+|---|---|---|
+| Couches | **4** (F, In1, In2, B) | 2 |
+| Dimensions | 170 × 100 mm | 38,0 × 85,5 mm |
+| Épaisseur | 1,6 mm (empilage KiCad : 0,1 + 1,24 + 0,1 mm de diélectrique) | 1,6 mm |
+| Cuivre | 35 µm (1 oz) partout | 35 µm (1 oz) |
+| Piste minimale | 0,2 mm | 0,2 mm (puissance en zones) |
+| Vias | 1 433 × Ø 0,8 / perçage 0,4 mm | 827 × Ø 0,6 / perçage 0,3 mm |
+| Perçage minimal | 0,4 mm | 0,3 mm |
+| Trous non métallisés | 12 (8 × Ø 2,7 ; 4 × Ø 3,4) | 4 × Ø 2,7 |
+| Fentes fraisées | 2, largeur 1 mm (contours fermés) | — |
+| Impédance contrôlée | non | non |
+| Finition | non fixée dans KiCad : HASL sans plomb ou ENIG, à choisir | idem |
+| Fichiers | `hardware/BMU-v2-48v/jlcpcb/gerber/` | `hardware/BMU_switch_mosfet_48v/jlcpcb/gerber/` |
+| BOM / CPL | 37 lignes / 91 placements | 7 lignes / 21 placements |
+
+Non établi : si l'empilage KiCad correspond à un empilage 4 couches
+standard de JLCPCB. Sans impédance contrôlée, l'empilage standard suffit
+a priori, mais il faut le vérifier au devis. Il faut aussi vérifier si
+le cuivre de 1 oz suffit aux courants de voie (point ouvert de l'audit,
+§ 2).
+
+**Assemblage.**
+- Les traversants restés au CPL seront posés par JLCPCB (assemblage
+  THT) : J2/J4 (RJ45) et J11/J12 (borniers) sur la carte mère, U2/U3
+  (embases IDC) sur la sous-carte.
+- Les traversants suivants sont **soudés à la main** et ne figurent ni
+  au BOM JLCPCB ni au CPL :
+
+| Carte | Repères | Pièce | LCSC | Qté/carte |
+|---|---|---|---|---|
+| Mère | H15–H22 | Embase femelle 2×5 2,54 (FH-00020) | C2685204 | 8 |
+| Mère | H23–H26 | Barrette 3 points 2,54 | C429954 | 4 |
+| Mère | J1 | Barrette femelle 1×4 2,54 | C2718488 | 1 |
+| Mère | J3 | Barrette 1×2 2,54 (« Manual ON ») | C27985187 | 1 |
+| Sous-carte | U1 | Barrette 1×2 2,54 | C32713268 | 1 |
+
+**Stocks à surveiller au devis** (LCSC, 3 décembre 2026) :
+- RJ45 C708669 : 40, alors qu'il en faut 2 par carte mère ;
+- R6 de la sous-carte C543001 : 20. Repli : C4261530, 200 mW, 407 en
+  stock ;
+- U9 LM5163QDDARQ1 C2877984 : 654 ;
+- L1 C5174474 : 620. L'appui de L1 sur son empreinte reste à confirmer
+  avant commande.
 
 ## Sources prix
 
