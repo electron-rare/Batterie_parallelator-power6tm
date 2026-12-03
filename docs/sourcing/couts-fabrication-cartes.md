@@ -57,9 +57,9 @@ Hypothèses : setup + pochoir ≈ 15 $/commande, ~4 références « Extended »
 | R1, R8, R46, R47 | Shunt HOVB4026 2 mΩ 5 W 1 % | 4 | 1,20 | 4,80 | |
 | U8 | ISO1540DR (isolateur I2C) | 1 | 1,40 | 1,40 | |
 | U6 | TCA9535PWR (GPIO expander) | 1 | 0,90 | 0,90 | |
-| U9 | LM5164DDAR (buck 100 V) | 1 | 2,20 | 2,20 | |
+| U9 | LM5163QDDARQ1 (buck 100 V, 0,5 A ; remplace le LM5164DDAR épuisé) | 1 | 2,20 | 2,20 | C2877984 |
 | U4 + TR1 | Driver VPS8505 + transfo VPT85BB-01A | 1+1 | 1,8 + 5,0 | 6,80 | ⚠ transfo VPSC, listé chez JLCPCB/LCSC (C2875071) : vérifier stock et assemblage au devis |
-| L1 | 100 µH 1,2 A (10,4×10,4) | 1 | 0,50 | 0,50 | |
+| L1 | 100 µH YNR1050-101M (10×10) | 1 | 0,50 | 0,50 | C5174474 |
 | D5, D9 | Diodes SMA 100 V | 2 | 0,04 | 0,08 | |
 | J2, J4 | RJ45 blindées (RC02535) | 2 | 0,40 | 0,80 | TH |
 | H15–H22 | Embases IDC 10P femelles | 8 | 0,20 | 1,60 | TH — réceptacles des sous-cartes |

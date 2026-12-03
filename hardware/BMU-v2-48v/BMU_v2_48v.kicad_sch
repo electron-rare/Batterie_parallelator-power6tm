@@ -4566,6 +4566,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C27985187"
+			(at 21.59 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 21.59 33.02 0)
 			(effects
@@ -5185,6 +5194,15 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 213.995 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C163926"
 			(at 213.995 41.91 0)
 			(effects
 				(font
@@ -6567,6 +6585,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C4747968"
+			(at 163.195 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" ""
 			(at 163.195 44.45 0)
 			(effects
@@ -6893,6 +6920,15 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 213.995 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C163926"
 			(at 213.995 31.75 0)
 			(effects
 				(font
@@ -8022,7 +8058,7 @@
 				
 			)
 		)
-		(property "Value" "LM5164DDAR"
+		(property "Value" "LM5163QDDARQ1"
 			(at 59.23 41.7 0)
 			(effects
 				(font
@@ -8041,6 +8077,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 62.23 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C2877984"
 			(at 62.23 38.1 0)
 			(effects
 				(font
@@ -8329,6 +8374,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C23091"
+			(at 83.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "RON: fsw 202kHz"
 			(at 83.82 62.23 0)
 			(effects
@@ -8430,6 +8484,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 97.79 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C1604"
 			(at 97.79 62.23 0)
 			(effects
 				(font
@@ -8547,6 +8610,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C5174474"
+			(at 111.76 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Isat > 1.2A"
 			(at 111.76 62.23 0)
 			(effects
@@ -8648,6 +8720,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 125.73 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C21397"
 			(at 125.73 62.23 0)
 			(effects
 				(font
@@ -8765,6 +8846,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C21397"
+			(at 139.7 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" ""
 			(at 139.7 62.23 0)
 			(effects
@@ -8866,6 +8956,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 153.67 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C25814"
 			(at 153.67 62.23 0)
 			(effects
 				(font
@@ -9101,6 +9200,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C23137"
+			(at 181.61 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "ripple type 3"
 			(at 181.61 62.23 0)
 			(effects
@@ -9202,6 +9310,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 195.58 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C1613"
 			(at 195.58 62.23 0)
 			(effects
 				(font
@@ -9319,7 +9436,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" ""
+		(property "LCSC Part" "C1683"
 			(at 209.55 62.23 0)
 			(effects
 				(font

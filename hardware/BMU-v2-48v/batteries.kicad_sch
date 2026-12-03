@@ -5872,6 +5872,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C17559600"
+			(at 139.7 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" ""
 			(at 139.7 36.83 0)
 			(effects
@@ -6789,6 +6798,15 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
+			(at 139.7 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C17559600"
 			(at 139.7 49.53 0)
 			(effects
 				(font

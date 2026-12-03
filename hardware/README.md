@@ -32,7 +32,7 @@ obligatoires** (A6).
 170 × 100 mm · **4 couches** · basée sur le PCB de production BMU v2.
 4 voies : INA237 (mode commun 85 V) + shunt 2 mΩ 5 W + réceptacle de
 sous-carte MOSFET. Chaînage RJ45, ISO1540 + VPS8505/VPT85BB pour la logique
-locale, **buck 100 V LM5164** (48 V → 5 V) intégré au schéma racine et
+locale, **buck 100 V LM5163/LM5164** (48 V → 5 V ; LM5163QDDARQ1 au BOM) intégré au schéma racine et
 routé dans le coin alim (remplace le MCP16331, Vin max 50 V).
 
 Schéma aligné sur le PCB de production (J1 = barrette 4 points sur le bus
