@@ -1,12 +1,12 @@
 G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*
-G04 #@! TF.CreationDate,2026-12-03T20:41:47+01:00*
+G04 #@! TF.CreationDate,2026-12-03T21:16:13+01:00*
 G04 #@! TF.ProjectId,BMU_v2_48v,424d555f-7632-45f3-9438-762e6b696361,rev?*
 G04 #@! TF.SameCoordinates,Original*
 G04 #@! TF.FileFunction,Soldermask,Top*
 G04 #@! TF.FilePolarity,Negative*
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-03 20:41:47*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-03 21:16:13*
 %MOMM*%
 %LPD*%
 G01*

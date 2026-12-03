@@ -5175,7 +5175,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50R"
+		(property "Value" "0R"
 			(at 212.979 42.672 0)
 			(effects
 				(font
@@ -5202,7 +5202,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C163926"
+		(property "LCSC Part" "C21189"
 			(at 213.995 41.91 0)
 			(effects
 				(font
@@ -6901,7 +6901,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50R"
+		(property "Value" "0R"
 			(at 212.979 32.512 0)
 			(effects
 				(font
@@ -6928,7 +6928,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C163926"
+		(property "LCSC Part" "C21189"
 			(at 213.995 31.75 0)
 			(effects
 				(font
