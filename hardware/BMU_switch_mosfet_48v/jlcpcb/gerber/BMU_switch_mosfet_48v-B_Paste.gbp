@@ -1,12 +1,12 @@
-G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*
-G04 #@! TF.CreationDate,2026-07-07T11:46:20+00:00*
-G04 #@! TF.ProjectId,BMU_switch_mosfet_48v,424d555f-7377-4697-9463-685f6d6f7366,rev?*
-G04 #@! TF.SameCoordinates,Original*
-G04 #@! TF.FileFunction,Paste,Bot*
-G04 #@! TF.FilePolarity,Positive*
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-12-03T06:08:12+01:00*%
+%TF.ProjectId,BMU_switch_mosfet_48v,424d555f-7377-4697-9463-685f6d6f7366,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Paste,Bot*%
+%TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.3) date 2026-07-07 11:46:20*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-03 06:08:12*
 %MOMM*%
 %LPD*%
 G01*

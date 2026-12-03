@@ -4151,7 +4151,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 87.63 100.33 0)
 			(effects
 				(font
@@ -4161,6 +4161,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 87.63 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C543001"
 			(at 87.63 100.33 0)
 			(effects
 				(font
@@ -4228,6 +4237,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 116.84 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C2486008"
 			(at 116.84 100.33 0)
 			(effects
 				(font

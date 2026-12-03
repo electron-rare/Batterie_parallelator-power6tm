@@ -16,9 +16,8 @@ assemblage SMT économique. Le devis en ligne JLCPCB fait foi.
 ## 1. Sous-carte MOSFET 48 V (`BMU_switch_mosfet_48v`)
 
 38,0 × 85,5 mm · 2 couches · 19 placements SMT + 3 connecteurs TH.
-R6/R7 (15 kΩ, 0402) dissipent ≈ 120 mW à 54,6 V : défaut A5 de l'audit,
-la puissance nominale de la référence C25756 n'est pas établie (0402
-courant : 62,5 mW).
+R6/R7 (15 kΩ) dissipent ≈ 120 mW à 54,6 V (défaut A5 de l'audit) : R6
+passe en 0402 anti-surge 200 mW, R7 en 1206 250 mW.
 
 ### Composants (par carte)
 
@@ -28,7 +27,8 @@ courant : 62,5 mW).
 | Q1, Q11 | MMBTA42 (NPN 300 V) | C8515 | 2 | 0,01 | 0,02 |
 | D1, D2 | BZT52C12 (zener 12 V) | C43491 | 2 | 0,01 | 0,02 |
 | R1–R5 | 10 K 1 % 0603 | C25804 | 5 | 0,001 | 0,01 |
-| R6, R7 | 15 K 1 % 0402 | C25756 | 2 | 0,001 | 0,00 |
+| R6 | 15 K 1 % 0402 200 mW (ERJ-PA2F1502X) | C543001 | 1 | 0,02 | 0,02 |
+| R7 | 15 K 1 % 1206 250 mW (RMCS1206FT15K0) | C2486008 | 1 | 0,01 | 0,01 |
 | U1 | Header 2P 2,54 | C32713268 | 1 | 0,03 | 0,03 |
 | U2, U3 | IDC 2×5 2,54 | C7501191 | 2 | 0,25 | 0,50 |
 | **Total composants** | | | | | **≈ 4,3 $** |

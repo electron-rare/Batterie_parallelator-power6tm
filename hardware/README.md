@@ -2,7 +2,7 @@
 
 > ⚠ **Projet en développement — ne pas fabriquer.** Ni la carte mère ni la
 > sous-carte ne sont fabricables en l'état : voir l'
-> [audit du 2026-12-02](../docs/audit/2026-12-02-audit.md) (défauts A1–A7).
+> [audit du 2026-12-02](../docs/audit/2026-12-02-audit.md) (défauts A1–A6).
 > Les dossiers `jlcpcb/` sont des exports de travail, pas des fichiers
 > prêts pour commande.
 
@@ -18,10 +18,10 @@ Coûts de fabrication (indicatifs) : [`../docs/sourcing/couts-fabrication-cartes
 en back-to-back : blocage bidirectionnel d'une voie de pack, clamp VGS
 zener 12 V + R série 15 k, commande MMBTA42 (300 V).
 
-Défauts connus (audit) : R6/R7 en 0402 trop faibles en puissance (A5),
-pastilles de drain trop proches des trous de fixation, **vis nylon
-obligatoires** (A6), accouplement avec le header 3 points de la carte mère
-non détrompé (A7).
+Points de l'audit : R6/R7 (≈ 120 mW) remplacées par une 0402 anti-surge
+200 mW (R6, coincée entre un trou et le bord) et une 1206 250 mW (R7)
+(A5) ; pastilles de drain trop proches des trous de fixation, **vis nylon
+obligatoires** (A6).
 
 | Schéma | PCB (3D) |
 |---|---|
