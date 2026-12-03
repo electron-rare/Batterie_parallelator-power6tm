@@ -4420,7 +4420,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C577211"
 			(at 31.75 39.37 0)
 			(effects
 				(font
@@ -4498,7 +4498,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C577211"
 			(at 43.18 39.37 0)
 			(effects
 				(font
@@ -6489,6 +6489,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C3032468"
+			(at 238.76 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" ""
 			(at 238.76 31.75 0)
 			(effects
@@ -7043,6 +7052,15 @@
 		)
 		(property "Datasheet" ""
 			(at 238.76 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C3032468"
+			(at 238.76 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
