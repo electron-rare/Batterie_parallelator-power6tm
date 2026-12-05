@@ -8,7 +8,7 @@ budget complet (énergie + fabrication des cartes BMU, **packs non compris**
 Schéma comparatif : [`options-comparees.svg`](../branchement/options-comparees.svg).
 Schéma détaillé (option A) : [`branchement-48v-systeme.svg`](../branchement/branchement-48v-systeme.svg).
 
-> ⚠ Les cartes BMU ne sont pas fabricables en l'état : voir l'[audit](../audit/2026-12-02-audit.md).
+> ⚠ Les cartes BMU n'ont jamais été fabriquées ni testées : voir l'[audit](../audit/2026-12-02-audit.md).
 > Les budgets ci-dessous sont indicatifs (prix MultiPlus-II revalidés fin 2026).
 
 ## Option A — « Sound system » 15 kWh / pics 10 kW (cible)

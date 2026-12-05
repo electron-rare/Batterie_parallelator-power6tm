@@ -1,11 +1,12 @@
 # Batterie_parallelator-power6tm
 
-> ## ⚠ Projet en développement — cartes non fabricables en l'état
+> ## ⚠ Projet en développement — cartes jamais fabriquées ni testées
 >
 > Un [audit complet](docs/audit/2026-12-02-audit.md) (2026-12-02) a relevé
-> 7 défauts bloquants sur les deux cartes BMU 48 V et de nombreuses erreurs
-> chiffrées dans la documentation (corrigées). **Ne commandez aucun circuit
-> imprimé à partir de ce dépôt.**
+> 6 défauts bloquants sur les deux cartes BMU 48 V. Ils sont traités dans
+> les fichiers KiCad depuis la v0.2, mais **aucune carte n'a été fabriquée
+> ni testée**, et des points restent ouverts (audit, § 2). Toute commande
+> à partir de ce dépôt est un prototype, à vos risques.
 
 ![Carte mère BMU-v2-48v, rendu 3D](hardware/img/rendus/BMU_v2_48v-blender-iso.jpg)
 
@@ -26,7 +27,8 @@ batteries Li-ion 48 V à fort courant (spectacle, tournée, site isolé) et
 veulent un point de départ documenté. Ce n'est pas un produit fini.
 
 **État** : études d'architecture et de budget (matériel Victron à valider à
-l'achat), conception KiCad des cartes **à corriger**, aucun essai au banc.
+l'achat), conception KiCad des cartes **corrigée après audit (v0.2)**, aucune carte
+fabriquée, aucun essai au banc.
 Le **firmware** n'est pas dans ce dépôt : il est dans l'
 [amont](https://github.com/KomplexKapharnaum/KXKM_Batterie_Parallelator).
 
@@ -45,7 +47,7 @@ Le **firmware** n'est pas dans ce dépôt : il est dans l'
 | [`docs/branchement/branchement-ac-boitier.svg`](docs/branchement/branchement-ac-boitier.svg) | Schéma AC : boîtier 230 V existant (KM1 inverseur de source) |
 | [`hardware/README.md`](hardware/README.md) | Cartes KiCad (mère 4 couches, sous-carte MOSFET) et **rendus 3D** (`hardware/img/rendus/`) |
 
-Les modèles 3D STEP, GLB et FreeCAD sont joints à la release « v0.1-audit » :
+Les modèles 3D STEP, GLB et FreeCAD sont joints à la release « v0.2 » :
 [page des releases](https://github.com/electron-rare/Batterie_parallelator-power6tm/releases).
 
 ## Cahier des charges
@@ -84,8 +86,8 @@ Bancs de **4 à 15 kWh** en packs 13s Li-ion génériques à BMS intégré
 
 Proposition d'architecture — matériel à valider à l'achat, puis banc :
 charge parallèle multi-packs (back-feed BMS), profil MPPT 54,6 V réel,
-inrush onduleur → précharge définitive. Les cartes sont à corriger avant
-toute fabrication (voir l'audit).
+inrush onduleur → précharge définitive. Les cartes n'ont jamais été
+fabriquées : un prototype reste à valider au banc (voir l'audit).
 
 ## Licences
 

@@ -22,7 +22,7 @@ vigilance carte mère : stock INA237 (repli INA238), transfo VPT85BB-01A
 (fabricant VPSC, listé chez JLCPCB/LCSC sous C2875071 : stock et
 assemblage à vérifier au devis).
 
-⚠ Les chiffrages portent sur des cartes **non fabricables en l'état**
+⚠ Les chiffrages portent sur des cartes **jamais fabriquées ni testées**
 (voir l'[audit](../audit/2026-12-02-audit.md)) ; la carte mère est à 4
 couches, pas 2.
 

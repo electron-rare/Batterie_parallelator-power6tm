@@ -1,6 +1,6 @@
 # power6tm — documentation
 
-> ⚠ **Projet en développement — cartes non fabricables en l'état**, voir l'[audit](audit/2026-12-02-audit.md).
+> ⚠ **Projet en développement — cartes jamais fabriquées ni testées**, voir l'[audit](audit/2026-12-02-audit.md) et sa suite (§ 1bis).
 
 Système énergie 48 V (13s) : bancs 4–15 kWh, pics 10 kW sur le 230 V,
 recharge secteur ou photovoltaïque. Voir le [README racine](../README.md)

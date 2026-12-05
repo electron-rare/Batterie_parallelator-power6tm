@@ -1,10 +1,10 @@
 # Hardware — cartes BMU 48 V (KiCad 10)
 
-> ⚠ **Projet en développement — ne pas fabriquer.** Ni la carte mère ni la
-> sous-carte ne sont fabricables en l'état : voir l'
-> [audit du 2026-12-02](../docs/audit/2026-12-02-audit.md) (défauts A1–A6).
-> Les dossiers `jlcpcb/` sont des exports de travail, pas des fichiers
-> prêts pour commande.
+> ⚠ **Projet en développement — cartes jamais fabriquées ni testées.** Les
+> défauts A1–A6 de l'[audit du 2026-12-02](../docs/audit/2026-12-02-audit.md)
+> sont traités dans les fichiers KiCad (v0.2), mais des points restent
+> ouverts (audit, § 2). Les dossiers `jlcpcb/` permettent un prototype, pas
+> une série : à relire avant toute commande.
 
 Copies de travail des designs 48 V, issues du dépôt amont
 [KXKM_Batterie_Parallelator](https://github.com/KomplexKapharnaum/KXKM_Batterie_Parallelator)
@@ -49,9 +49,8 @@ la fermeture des 4 voies et désactive tout contrôle par le firmware
 
 ## Rendus 3D
 
-Rendus de la release « v0.1-audit », faits **avant** l'alignement du
-schéma, des fentes et des plots RJ45 : à refaire pour la v0.2. Un rendu
-n'est pas une preuve d'assemblage.
+Rendus des PCB de la v0.2 (KiCad 10.0.8 et Blender). Un rendu n'est pas
+une preuve d'assemblage.
 
 Carte mère `BMU-v2-48v` :
 
@@ -70,7 +69,7 @@ Sous-carte `BMU_switch_mosfet_48v` :
 | ![Sous-carte, dessus](img/rendus/BMU_switch_mosfet_48v-top.jpg) | ![Sous-carte, dessous](img/rendus/BMU_switch_mosfet_48v-bottom.jpg) |
 
 Les modèles 3D **STEP, GLB et FreeCAD (`.FCStd`)** ne sont pas dans git : ils
-sont joints à la release « v0.1-audit » de la
+sont joints à la release « v0.2 » de la
 [page des releases](https://github.com/electron-rare/Batterie_parallelator-power6tm/releases).
 
 Trois modèles 3D sont des **gabarits de forme**, pas les vrais composants :

@@ -4,12 +4,12 @@
 TVA/douane (~20 % à l'import)**, barème JLCPCB économique 2 couches HASL +
 assemblage SMT économique. Le devis en ligne JLCPCB fait foi.
 
-> ⚠ **Ne pas commander sur ces fichiers.** Les deux cartes ne sont pas
-> fabricables en l'état (voir l'[audit](../audit/2026-12-02-audit.md)). La
+> ⚠ **Prototype seulement.** Les deux cartes n'ont jamais été fabriquées
+> ni testées, et des points restent ouverts (voir l'[audit](../audit/2026-12-02-audit.md)). La
 > carte mère est à **4 couches** : le barème 2 couches de la section 1 ne
 > s'applique qu'à la sous-carte. Le BOM de la carte mère (37 lignes JLCPCB, toutes
 > avec une référence LCSC, hors traversants soudés à la main) et son CPL
-> (91 placements) ont été refaits sur la branche `fix/schematic-audit`. Les prix IRF5210 et INA237 sont
+> (91 placements) ont été refaits pour la v0.2. Les prix IRF5210 et INA237 sont
 > sous-estimés de **+25 à 40 %** aux petites quantités.
 
 ## 1. Sous-carte MOSFET 48 V (`BMU_switch_mosfet_48v`)
@@ -107,7 +107,7 @@ reste l'électronique de puissance Victron et les panneaux (voir
 
 ## 4. Dossier de devis JLCPCB (préparé, pas commandé)
 
-Paramètres relevés dans les fichiers KiCad (branche `fix/schematic-audit`).
+Paramètres relevés dans les fichiers KiCad (v0.2).
 À saisir dans le devis en ligne ; le devis fait foi.
 
 | Paramètre | Carte mère `BMU-v2-48v` | Sous-carte `BMU_switch_mosfet_48v` |
