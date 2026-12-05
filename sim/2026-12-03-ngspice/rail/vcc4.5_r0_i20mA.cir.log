@@ -1,0 +1,42 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * vps8505 + vpt85bb-01a push-pull, case vcc4.5_r0_i20ma
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vcc                                        4.5
+vcci                                       4.5
+g1                                           0
+g2                                           0
+vd1                                        4.5
+vd2                                        4.5
+t3                                         4.5
+t1                                         4.5
+xa                                         4.5
+t3b                                        4.5
+s5                                       4.655
+ya                                       4.655
+s6                                       4.655
+s4b                                      4.655
+s4                                       4.655
+rail                                     4.655
+lsb#branch                         1.16325e-13
+lsa#branch                        -1.13304e-13
+lpb#branch                        -4.55499e-08
+lpa#branch                         4.55499e-08
+vg2#branch                                   0
+vg1#branch                                   0
+vcc#branch                        -9.10997e-08
+
+
+No. of Data Rows : 83426
+ngspice-47 done

@@ -1,0 +1,60 @@
+* VPS8505 + VPT85BB-01A push-pull, case vcc2.97_r0_i5mA
+.param VCCv=2.97 Rser=0 Iload=0.005
+.param fsw=390k T={1/fsw} Ton={T/2-175n}
+.param rds={max(0.09,0.108-(VCCv-3)*0.009)}
+Vcc vcc 0 DC {VCCv}
+Rvs vcc vcci 20m
+Cc1 vcci 0 10u
+Cc2 vcci 0 0.1u
+Vg1 g1 0 PULSE(0 1 0 5n 5n {Ton} {T})
+Vg2 g2 0 PULSE(0 1 {T/2} 5n 5n {Ton} {T})
+.model SWD SW(Vt=0.5 Vh=0.1 Ron=1 Roff=1e8)
+S1 vd1 0 g1 0 SWD1
+S2 vd2 0 g2 0 SWD2
+.model SWD1 SW(Vt=0.5 Vh=0.1 Ron={rds} Roff=1e8)
+.model SWD2 SW(Vt=0.5 Vh=0.1 Ron={rds} Roff=1e8)
+.model DB D(Is=1e-10 Rs=0.1 Cjo=50p)
+Cd1 vd1 0 100p
+Cd2 vd2 0 100p
+DB1 0 vd1 DB
+DB2 0 vd2 DB
+R7 vd1 t3 {max(Rser,1m)}
+R6 vd2 t1 {max(Rser,1m)}
+* transformer: primary halves (dot at centre tap / far end), secondary halves
+Lpa vcci xa 150u
+Rpa xa t1 0.34
+Lpb t3b vcci 150u
+Rpb t3 t3b 0.34
+Lsa s5 ya {150u*1.11*1.11}
+Rsa ya s6 0.38
+Lsb s4b s5 {150u*1.11*1.11}
+Rsb s4 s4b 0.38
+K1 Lpa Lpb 0.999
+K2 Lpa Lsa 0.999
+K3 Lpa Lsb 0.999
+K4 Lpb Lsa 0.999
+K5 Lpb Lsb 0.999
+K6 Lsa Lsb 0.999
+Rref s5 0 1e9
+.model SS110 D(Is=2e-8 N=1.5 Rs=0.15 Cjo=60p)
+D5 s6 rail SS110
+D9 s4 rail SS110
+C8 rail s5 0.1u
+C15 rail s5 1u
+C16 rail s5 10u
+Cd rail s5 0.6u
+Bld rail s5 I={Iload*min(max(v(rail,s5)/1,0),1)}
+.options reltol=2m abstol=1n vntol=1u method=gear gmin=1e-10 itl4=50
+.ic v(rail)=2.987
+.tran 5n 16m 15.4m 10n
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+run
+let vr = v(rail)-v(s5)
+let icc = -i(Vcc)
+wrdata vcc2.97_r0_i5mA.dat vr icc
+quit
+.endc
+.end

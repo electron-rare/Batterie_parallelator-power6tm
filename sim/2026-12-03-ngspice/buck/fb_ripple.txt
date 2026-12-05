@@ -1,0 +1,4 @@
+v39_i50mA.dat FB_pp=20.3 mV  T_mean=9.383 us  T_min=9.258  T_max=9.725  n=212
+v48_i50mA.dat FB_pp=20.1 mV  T_mean=9.456 us  T_min=9.240  T_max=9.518  n=210
+v54.6_i50mA.dat FB_pp=20.7 mV  T_mean=9.795 us  T_min=9.565  T_max=9.865  n=203
+v48_i5mA.dat FB_pp=20.2 mV  T_mean=96.495 us  T_min=96.477  T_max=96.517  n=20

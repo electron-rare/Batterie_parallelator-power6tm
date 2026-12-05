@@ -1,0 +1,56 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * lm5163 behavioural cot buck - case v54.6_i5ma_coutderated
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vsrc                                         0
+vin                               -1.09728e-97
+ci1                                          0
+ci2                                          0
+sw                                 2.98069e-97
+hsa                                          0
+lsa                                          0
+n1                                 2.98069e-97
+n2                                8.81862e-107
+vout                              8.81862e-107
+co1m                                         0
+co2m                                         0
+fb                                2.11986e-107
+rip                                2.98069e-97
+vref                                         0
+dfb                              -2.11986e-107
+dval                                       0.6
+dzc                                      0.005
+dil                                      -0.75
+dtm                                         -1
+ct                                           0
+qa                                           0
+nqa                                          1
+btm#branch                                   0
+bil#branch                                   0
+vsl#branch                         8.81862e-97
+bzc#branch                                   0
+bval#branch                                  0
+bfb#branch                                   0
+bvref#branch                                 0
+l1#branch                          8.81862e-97
+vsrc#branch                       -5.48642e-97
+adn#branch_1_0                               0
+adq#branch_1_0                               0
+adl#branch_1_0                               0
+adh#branch_1_0                               0
+
+
+No. of Data Rows : 367273
+ngspice-47 done

@@ -1,0 +1,6 @@
+v48_i300mA_ccm_C23_4.0n.dat FB_pp=17.1 mV  T_mean=4.599 us  T_min=4.565  T_max=4.891  n=434
+v48_i300mA_ccm_C23_5.0n.dat FB_pp=13.9 mV  T_mean=4.603 us  T_min=4.495  T_max=4.955  n=434
+v48_i300mA_ccm_C23_8.0n.dat FB_pp=9.0 mV  T_mean=4.611 us  T_min=4.495  T_max=5.056  n=433
+v48_i50mA_C23_4.0n.dat FB_pp=16.9 mV  T_mean=9.464 us  T_min=9.241  T_max=9.542  n=210
+v48_i50mA_C23_5.0n.dat FB_pp=13.7 mV  T_mean=9.479 us  T_min=9.472  T_max=9.496  n=209
+v48_i50mA_C23_8.0n.dat FB_pp=9.2 mV  T_mean=9.485 us  T_min=9.474  T_max=9.498  n=210

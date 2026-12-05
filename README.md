@@ -93,8 +93,8 @@ toute fabrication (voir l'audit).
   [CERN-OHL-S-2.0](hardware/LICENSE) (SPDX : `CERN-OHL-S-2.0`).
 - **Documentation** (`docs/`, `README.md`, schémas et images) :
   [CC-BY-SA-4.0](LICENSE) (SPDX : `CC-BY-SA-4.0`).
-- **Code** : aucun dans ce dépôt (le firmware est dans l'amont, GPL-3). Tout
-  firmware ou script ajouté ici sera sous `GPL-3.0-or-later`.
+- **Code** : scripts de simulation de `sim/` sous `GPL-3.0-or-later`, comme
+  tout firmware ou script ajouté ici (le firmware est dans l'amont, GPL-3).
 
 Le dépôt amont `KXKM_Batterie_Parallelator` reste sous GPL-3.0.
 
